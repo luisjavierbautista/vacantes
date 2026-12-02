@@ -1,7 +1,7 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-01",
- "corrida_hora": "2026-12-01 00:04",
+ "corrida": "2026-12-02",
+ "corrida_hora": "2026-12-02 08:57",
  "fuentes": {
   "elempleo": {
    "avisos": 17,
@@ -12,7 +12,7 @@
    "error": null
   },
   "workday": {
-   "avisos": 7,
+   "avisos": 12,
    "error": null
   },
   "greenhouse": {
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 0,
+   "avisos": 3,
    "error": null
   },
   "apify_linkedin": {
@@ -34,10 +34,13 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 25,
- "descartados": 7,
+ "avisos_recogidos": 33,
+ "descartados": 12,
  "fusionados": [],
- "nuevas": [],
+ "nuevas": [
+  "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
+  "shopfully|senior total rewards lead|"
+ ],
  "reaparecidas": [],
  "ausentes": [],
  "republicadas": [],
@@ -110,6 +113,79 @@
    "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-11-10",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
+   "cargo": "Manager – Compensation & Benefits, Japan",
+   "empresa": "GSK",
+   "empresa_anonima": false,
+   "ciudad": "Japan - Tokyo - Akasaka",
+   "salario": null,
+   "publicado": "2026-12-02",
+   "vigente_hasta": null,
+   "contrato": "A tiempo completo",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "452294",
+   "pais": "Japón",
+   "fuentes": [
+    {
+     "fuente": "workday",
+     "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Japan---Tokyo---Akasaka/Manager---Compensation---Benefits--Japan_452294-1",
+     "id_fuente": "452294"
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Remote",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "dice remoto, pero el aviso es de Japón: confirma que contrate desde Colombia"
+   ],
+   "id": "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "multinacional europea",
+     "puntos": 15,
+     "nota": "por la lista objetivo"
+    },
+    {
+     "concepto": "está en la lista de empresas objetivo",
+     "puntos": 10,
+     "nota": "GSK"
+    },
+    {
+     "concepto": "remoto, pero anclado a Japón",
+     "puntos": 0,
+     "nota": "«Remote» en un aviso de Japón: no confirma que contrate desde Colombia, así que no suma"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "job evaluation, pay equity"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 0 día(s)"
+    }
+   ],
+   "puntaje": 47,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-02",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -369,6 +445,82 @@
    "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-10-30",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
+   "cargo": "Senior Total Rewards Lead",
+   "empresa": "Shopfully",
+   "empresa_anonima": false,
+   "ciudad": "",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "senior-total-rewards-lead-113676",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/shopfully/senior-total-rewards-lead-113676",
+     "id_fuente": "senior-total-rewards-lead-113676"
+    },
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/shopfully/senior-total-rewards-lead-354251",
+     "id_fuente": "senior-total-rewards-lead-354251"
+    }
+   ],
+   "inc": [
+    "ciudad",
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "híbrido",
+   "modalidad_literal": "hybrid",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "ciudad sin publicar"
+   ],
+   "id": "shopfully|senior total rewards lead|",
+   "duplicados_hoy": 2,
+   "desglose": [
+    {
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Senior Total Rewards Lead"
+    },
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "total rewards, lti, pay equity"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 37,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-02",
    "republicaciones": 0,
    "reapariciones": 0
   },
