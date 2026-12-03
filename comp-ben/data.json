@@ -1,10 +1,10 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-02",
- "corrida_hora": "2026-12-02 08:57",
+ "corrida": "2026-12-03",
+ "corrida_hora": "2026-12-03 13:20",
  "fuentes": {
   "elempleo": {
-   "avisos": 17,
+   "avisos": 18,
    "error": null
   },
   "computrabajo": {
@@ -12,7 +12,7 @@
    "error": null
   },
   "workday": {
-   "avisos": 12,
+   "avisos": 10,
    "error": null
   },
   "greenhouse": {
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 3,
+   "avisos": 0,
    "error": null
   },
   "apify_linkedin": {
@@ -34,15 +34,16 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 33,
- "descartados": 12,
+ "avisos_recogidos": 29,
+ "descartados": 9,
  "fusionados": [],
  "nuevas": [
-  "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
-  "shopfully|senior total rewards lead|"
+  "mundial de seguros|gestor de compensacion y salarios|bogota"
  ],
  "reaparecidas": [],
- "ausentes": [],
+ "ausentes": [
+  "shopfully|senior total rewards lead|"
+ ],
  "republicadas": [],
  "vigentes": [
   {
@@ -179,12 +180,12 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 0 día(s)"
+     "nota": "hace 1 día(s)"
     }
    ],
    "puntaje": 47,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
    "reapariciones": 0
@@ -486,7 +487,8 @@
    "modalidad_literal": "hybrid",
    "modalidad_por_confirmar": false,
    "marcas": [
-    "ciudad sin publicar"
+    "ciudad sin publicar",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "id": "shopfully|senior total rewards lead|",
    "duplicados_hoy": 2,
@@ -518,8 +520,8 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
    "reapariciones": 0
@@ -711,6 +713,71 @@
    "visto_desde": "2026-10-12",
    "republicaciones": 0,
    "reapariciones": 4
+  },
+  {
+   "cargo": "Gestor de Compensación y Salarios - Bogotá",
+   "empresa": "COMPAÑÍA MUNDIAL DE SEGUROS S.A",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 3500001.0,
+    "max": 4000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-02",
+   "vigente_hasta": "2027-01-31",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/gestor-de-compensacion-y-salarios-bogota-1886805832",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "mundial de seguros|gestor de compensacion y salarios|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 7,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-03",
+   "republicaciones": 0,
+   "reapariciones": 0
   },
   {
    "cargo": "HR Operations Payroll Compensation Coordinator",
