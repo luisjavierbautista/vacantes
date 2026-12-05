@@ -1,10 +1,10 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-04",
- "corrida_hora": "2026-12-04 19:43",
+ "corrida": "2026-12-05",
+ "corrida_hora": "2026-12-05 19:16",
  "fuentes": {
   "elempleo": {
-   "avisos": 19,
+   "avisos": 20,
    "error": null
   },
   "computrabajo": {
@@ -30,17 +30,23 @@
  },
  "fallos": [
   {
+   "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-relaciones-laborales-contratacion-estructura-y-compensacion-1886776942",
+   "motivo": "HTTP 410"
+  },
+  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 30,
+ "avisos_recogidos": 31,
  "descartados": 10,
  "fusionados": [],
- "nuevas": [],
+ "nuevas": [
+  "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota"
+ ],
  "reaparecidas": [],
  "ausentes": [
-  "shopfully|senior total rewards lead|"
+  "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-10-06"
  ],
  "republicadas": [],
  "vigentes": [
@@ -178,7 +184,7 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 2 día(s)"
+     "nota": "hace 3 día(s)"
     }
    ],
    "puntaje": 47,
@@ -448,83 +454,6 @@
    "reapariciones": 0
   },
   {
-   "cargo": "Senior Total Rewards Lead",
-   "empresa": "Shopfully",
-   "empresa_anonima": false,
-   "ciudad": "",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "senior-total-rewards-lead-113676",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/shopfully/senior-total-rewards-lead-113676",
-     "id_fuente": "senior-total-rewards-lead-113676"
-    },
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/shopfully/senior-total-rewards-lead-354251",
-     "id_fuente": "senior-total-rewards-lead-354251"
-    }
-   ],
-   "inc": [
-    "ciudad",
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "híbrido",
-   "modalidad_literal": "hybrid",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "ciudad sin publicar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "shopfully|senior total rewards lead|",
-   "duplicados_hoy": 2,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Senior Total Rewards Lead"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "total rewards, lti, pay equity"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 37,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-02",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
    "cargo": "coordinador de compensación",
    "empresa": "Clinica Medicos SA",
    "empresa_anonima": false,
@@ -767,7 +696,7 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 2 día(s)"
+     "nota": "hace 3 día(s)"
     }
    ],
    "puntaje": 7,
@@ -1105,7 +1034,8 @@
    "id": "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-10-06",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1125,11 +1055,74 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-07",
    "republicaciones": 0,
    "reapariciones": 1
+  },
+  {
+   "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
+   "empresa": "SUMMAR PRODUCTIVIDAD S.A.S",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 5500001.0,
+    "max": 6000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-04",
+   "vigente_hasta": "2027-02-02",
+   "contrato": "PER_DIEM",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807001",
+     "id_fuente": null
+    },
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807003",
+     "id_fuente": null
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota",
+   "duplicados_hoy": 2,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "6.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": -5,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-05",
+   "republicaciones": 0,
+   "reapariciones": 0
   },
   {
    "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
@@ -1351,6 +1344,84 @@
   }
  ],
  "caidas": [
+  {
+   "cargo": "Senior Total Rewards Lead",
+   "empresa": "Shopfully",
+   "empresa_anonima": false,
+   "ciudad": "",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "senior-total-rewards-lead-113676",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/shopfully/senior-total-rewards-lead-113676",
+     "id_fuente": "senior-total-rewards-lead-113676"
+    },
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/shopfully/senior-total-rewards-lead-354251",
+     "id_fuente": "senior-total-rewards-lead-354251"
+    }
+   ],
+   "inc": [
+    "ciudad",
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "híbrido",
+   "modalidad_literal": "hybrid",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "ciudad sin publicar",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "shopfully|senior total rewards lead|",
+   "duplicados_hoy": 2,
+   "desglose": [
+    {
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Senior Total Rewards Lead"
+    },
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "total rewards, lti, pay equity"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 37,
+   "nueva": false,
+   "visto_desde": "2026-12-02",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "desaparecio": "2026-12-05",
+   "dias_publicada": 3
+  },
   {
    "cargo": "Jefe de recursos humanos",
    "empresa": "COBRA INSTALACIONES Y SERVICIOS SUCURSAL S.A",
