@@ -1,7 +1,7 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-05",
- "corrida_hora": "2026-12-05 19:16",
+ "corrida": "2026-12-06",
+ "corrida_hora": "2026-12-06 19:17",
  "fuentes": {
   "elempleo": {
    "avisos": 20,
@@ -30,10 +30,6 @@
  },
  "fallos": [
   {
-   "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-relaciones-laborales-contratacion-estructura-y-compensacion-1886776942",
-   "motivo": "HTTP 410"
-  },
-  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
@@ -41,9 +37,7 @@
  "avisos_recogidos": 31,
  "descartados": 10,
  "fusionados": [],
- "nuevas": [
-  "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota"
- ],
+ "nuevas": [],
  "reaparecidas": [],
  "ausentes": [
   "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-10-06"
@@ -118,79 +112,6 @@
    "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-11-10",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Manager – Compensation & Benefits, Japan",
-   "empresa": "GSK",
-   "empresa_anonima": false,
-   "ciudad": "Japan - Tokyo - Akasaka",
-   "salario": null,
-   "publicado": "2026-12-02",
-   "vigente_hasta": null,
-   "contrato": "A tiempo completo",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "452294",
-   "pais": "Japón",
-   "fuentes": [
-    {
-     "fuente": "workday",
-     "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Japan---Tokyo---Akasaka/Manager---Compensation---Benefits--Japan_452294-1",
-     "id_fuente": "452294"
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Remote",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "dice remoto, pero el aviso es de Japón: confirma que contrate desde Colombia"
-   ],
-   "id": "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "multinacional europea",
-     "puntos": 15,
-     "nota": "por la lista objetivo"
-    },
-    {
-     "concepto": "está en la lista de empresas objetivo",
-     "puntos": 10,
-     "nota": "GSK"
-    },
-    {
-     "concepto": "remoto, pero anclado a Japón",
-     "puntos": 0,
-     "nota": "«Remote» en un aviso de Japón: no confirma que contrate desde Colombia, así que no suma"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "job evaluation, pay equity"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 3 día(s)"
-    }
-   ],
-   "puntaje": 47,
-   "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-02",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -454,6 +375,74 @@
    "reapariciones": 0
   },
   {
+   "cargo": "Manager – Compensation & Benefits, Japan",
+   "empresa": "GSK",
+   "empresa_anonima": false,
+   "ciudad": "Japan - Tokyo - Akasaka",
+   "salario": null,
+   "publicado": "2026-12-02",
+   "vigente_hasta": null,
+   "contrato": "A tiempo completo",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "452294",
+   "pais": "Japón",
+   "fuentes": [
+    {
+     "fuente": "workday",
+     "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Japan---Tokyo---Akasaka/Manager---Compensation---Benefits--Japan_452294-1",
+     "id_fuente": "452294"
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Remote",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "dice remoto, pero el aviso es de Japón: confirma que contrate desde Colombia"
+   ],
+   "id": "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "multinacional europea",
+     "puntos": 15,
+     "nota": "por la lista objetivo"
+    },
+    {
+     "concepto": "está en la lista de empresas objetivo",
+     "puntos": 10,
+     "nota": "GSK"
+    },
+    {
+     "concepto": "remoto, pero anclado a Japón",
+     "puntos": 0,
+     "nota": "«Remote» en un aviso de Japón: no confirma que contrate desde Colombia, así que no suma"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "job evaluation, pay equity"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 37,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-12-02",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
    "cargo": "coordinador de compensación",
    "empresa": "Clinica Medicos SA",
    "empresa_anonima": false,
@@ -642,71 +631,6 @@
    "reapariciones": 4
   },
   {
-   "cargo": "Gestor de Compensación y Salarios - Bogotá",
-   "empresa": "COMPAÑÍA MUNDIAL DE SEGUROS S.A",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 3500001.0,
-    "max": 4000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-12-02",
-   "vigente_hasta": "2027-01-31",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/gestor-de-compensacion-y-salarios-bogota-1886805832",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "mundial de seguros|gestor de compensacion y salarios|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 3 día(s)"
-    }
-   ],
-   "puntaje": 7,
-   "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-03",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
    "cargo": "HR Operations Payroll Compensation Coordinator",
    "empresa": "DAVITA SAS",
    "empresa_anonima": false,
@@ -814,6 +738,66 @@
    "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-10-24",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
+   "cargo": "Gestor de Compensación y Salarios - Bogotá",
+   "empresa": "COMPAÑÍA MUNDIAL DE SEGUROS S.A",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 3500001.0,
+    "max": 4000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-02",
+   "vigente_hasta": "2027-01-31",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/gestor-de-compensacion-y-salarios-bogota-1886805832",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "mundial de seguros|gestor de compensacion y salarios|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -3,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-12-03",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -1035,7 +1019,7 @@
    "duplicados_hoy": 1,
    "marcas": [
     "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "desglose": [
     {
@@ -1055,7 +1039,7 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-07",
    "republicaciones": 0,
@@ -1114,12 +1098,12 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": -5,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-05",
    "republicaciones": 0,
    "reapariciones": 0
