@@ -1,10 +1,10 @@
 {
  "busqueda": "comp-ben",
  "corrida": "2026-12-08",
- "corrida_hora": "2026-12-08 00:31",
+ "corrida_hora": "2026-12-08 22:22",
  "fuentes": {
   "elempleo": {
-   "avisos": 20,
+   "avisos": 19,
    "error": null
   },
   "computrabajo": {
@@ -12,7 +12,7 @@
    "error": null
   },
   "workday": {
-   "avisos": 7,
+   "avisos": 8,
    "error": null
   },
   "greenhouse": {
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 0,
+   "avisos": 1,
    "error": null
   },
   "apify_linkedin": {
@@ -30,7 +30,7 @@
  },
  "fallos": [
   {
-   "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-administracion-de-personal-y-planta-nomina-compensaciones-1886778245",
+   "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-administracion-laboral-y-compensacion-1886778985",
    "motivo": "HTTP 410"
   },
   {
@@ -38,8 +38,8 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 30,
- "descartados": 8,
+ "avisos_recogidos": 31,
+ "descartados": 10,
  "fusionados": [
   {
    "conservado": "JEFE DE NÓMINA Y COMPENSACIÓN MANEJO DE SISTEMA HEINSOHN Y POWER BI",
@@ -47,12 +47,10 @@
    "parecido": 0.75
   }
  ],
- "nuevas": [
-  "summar productividad|jefe de nomina y compensacion manejo de sistema heinsohn y power bi|bogota",
-  "summar temporales|jefe de nomina y compensacion amplia experiencia en power bi y heinsohn|bogota"
- ],
+ "nuevas": [],
  "reaparecidas": [],
  "ausentes": [
+  "politecnico grancolombiano|profesional de administracion laboral y compensacion|bogota",
   "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota",
   "adecco|coordinador de administracion de personal y planta nomina compensaciones|bogota"
  ],
@@ -638,11 +636,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-12",
    "republicaciones": 0,
-   "reapariciones": 4
+   "reapariciones": 4,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "HR Operations Payroll Compensation Coordinator",
@@ -881,7 +882,7 @@
    ],
    "puntaje": -3,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
    "reapariciones": 0
@@ -1123,13 +1124,13 @@
     }
    ],
    "puntaje": -5,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-05",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -1185,7 +1186,7 @@
    ],
    "puntaje": -5,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
    "reapariciones": 0
@@ -1290,13 +1291,13 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-08",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
