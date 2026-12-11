@@ -1,10 +1,10 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-10",
- "corrida_hora": "2026-12-10 01:29",
+ "corrida": "2026-12-11",
+ "corrida_hora": "2026-12-11 04:23",
  "fuentes": {
   "elempleo": {
-   "avisos": 20,
+   "avisos": 19,
    "error": null
   },
   "computrabajo": {
@@ -34,26 +34,27 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 31,
+ "avisos_recogidos": 30,
  "descartados": 8,
  "fusionados": [
   {
-   "conservado": "JEFE DE NÓMINA Y COMPENSACIÓN MANEJO DE SISTEMA HEINSOHN Y POWER BI",
-   "absorbido": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
+   "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
+   "absorbido": "JEFE DE NÓMINA Y COMPENSACIÓN MANEJO DE SISTEMA HEINSOHN Y POWER BI",
    "parecido": 0.75
   }
  ],
- "nuevas": [
-  "industrias inca|coordinador de compensacion|bogota",
-  "azzorti|coordinador de compensacion|bogota",
-  "empresa no revelada|jefe de recursos humanos|bogota#anon:4000001-4500000-2026-12-09"
+ "nuevas": [],
+ "reaparecidas": [
+  "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota"
  ],
- "reaparecidas": [],
  "ausentes": [
-  "politecnico grancolombiano|profesional de administracion laboral y compensacion|bogota",
+  "empresa no revelada|jefe de recursos humanos|bogota#anon:4000001-4500000-2026-12-09",
+  "summar productividad|jefe de nomina y compensacion manejo de sistema heinsohn y power bi|bogota",
   "fundacion plan|profesional lider compensacion contratacion y bienestar|bogota"
  ],
- "republicadas": [],
+ "republicadas": [
+  "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota"
+ ],
  "vigentes": [
   {
    "cargo": "Reward Partner",
@@ -573,12 +574,12 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 32,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0
@@ -643,12 +644,12 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 32,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0
@@ -719,72 +720,6 @@
    "reapariciones": 0
   },
   {
-   "cargo": "PROFESIONAL DE ADMINISTRACIÓN LABORAL Y COMPENSACIÓN",
-   "empresa": "Politecnico Grancolombiano",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 4000001.0,
-    "max": 4500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-09",
-   "vigente_hasta": "2026-12-08",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-administracion-laboral-y-compensacion-1886778985",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Teletrabajo",
-   "modalidad_por_confirmar": false,
-   "id": "politecnico grancolombiano|profesional de administracion laboral y compensacion|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "Teletrabajo"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "4.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": 12,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-10-12",
-   "republicaciones": 0,
-   "reapariciones": 4,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
-  },
-  {
    "cargo": "jefe de recursos humanos - BARRANQUILLA",
    "empresa": "CONFIDENTIAL",
    "empresa_anonima": true,
@@ -821,7 +756,8 @@
    "id": "empresa no revelada|jefe de recursos humanos|bogota#anon:4000001-4500000-2026-12-09",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -851,8 +787,8 @@
     }
    ],
    "puntaje": 7,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0
@@ -1093,11 +1029,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "LÍDER DE NÓMINA Y COMPENSACIÓN - CAJICÁ | REF. 1626469498-36",
@@ -1280,64 +1219,6 @@
    "reapariciones": 0
   },
   {
-   "cargo": "Jefe De Nomina Y Compensación - Amplia experiencia en Power Bi Y Heinsohn",
-   "empresa": "SUMMAR TEMPORALES SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 5500000.0,
-    "max": 5500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-12-07",
-   "vigente_hasta": "2027-02-05",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "99937288F16CD29A",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-nomina-y-compensacion-amplia-experiencia-en-power-bi-y-heinsohn-en-bogota-dc-FBEA4BB92DAEEE6D61373E686DCF3405",
-     "id_fuente": "99937288F16CD29A"
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
-   "modalidad_por_confirmar": false,
-   "id": "summar temporales|jefe de nomina y compensacion amplia experiencia en power bi y heinsohn|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "5.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 3 día(s)"
-    }
-   ],
-   "puntaje": -5,
-   "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
    "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
    "empresa": "Cibergestión - Liquitty",
    "empresa_anonima": false,
@@ -1391,6 +1272,126 @@
    "reapariciones": 1
   },
   {
+   "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
+   "empresa": "SUMMAR PRODUCTIVIDAD S.A.S",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 5500001.0,
+    "max": 6000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-04",
+   "vigente_hasta": "2027-02-02",
+   "contrato": "PER_DIEM",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807001",
+     "id_fuente": null
+    },
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807003",
+     "id_fuente": null
+    },
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-manejo-de-sistema-heinsohn-y-power-bi-1886807291",
+     "id_fuente": null
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota",
+   "duplicados_hoy": 2,
+   "titulos_alternos": [
+    "JEFE DE NÓMINA Y COMPENSACIÓN MANEJO DE SISTEMA HEINSOHN Y POWER BI"
+   ],
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "6.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -15,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-12-05",
+   "republicaciones": 1,
+   "reapariciones": 1,
+   "reaparecida": true
+  },
+  {
+   "cargo": "Jefe De Nomina Y Compensación - Amplia experiencia en Power Bi Y Heinsohn",
+   "empresa": "SUMMAR TEMPORALES SAS",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 5500000.0,
+    "max": 5500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-07",
+   "vigente_hasta": "2027-02-05",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "99937288F16CD29A",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-nomina-y-compensacion-amplia-experiencia-en-power-bi-y-heinsohn-en-bogota-dc-FBEA4BB92DAEEE6D61373E686DCF3405",
+     "id_fuente": "99937288F16CD29A"
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "summar temporales|jefe de nomina y compensacion amplia experiencia en power bi y heinsohn|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "5.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -15,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
    "cargo": "Profesional Líder Compensación, Contratación y Bienestar",
    "empresa": "Fundación Plan",
    "empresa_anonima": false,
@@ -1437,13 +1438,13 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-28",
    "republicaciones": 0,
    "reapariciones": 1,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -1508,19 +1509,19 @@
  ],
  "caidas": [
   {
-   "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
-   "empresa": "SUMMAR PRODUCTIVIDAD S.A.S",
+   "cargo": "PROFESIONAL DE ADMINISTRACIÓN LABORAL Y COMPENSACIÓN",
+   "empresa": "Politecnico Grancolombiano",
    "empresa_anonima": false,
    "ciudad": "Bogotá D.C.",
    "salario": {
-    "min": 5500001.0,
-    "max": 6000000.0,
+    "min": 4000001.0,
+    "max": 4500000.0,
     "moneda": "COP",
     "periodo": "MONTH"
    },
-   "publicado": "2026-12-04",
-   "vigente_hasta": "2027-02-02",
-   "contrato": "PER_DIEM",
+   "publicado": "2026-10-09",
+   "vigente_hasta": "2026-12-08",
+   "contrato": "FULL_TIME",
    "agencia": null,
    "direccion": null,
    "lat": null,
@@ -1530,22 +1531,17 @@
    "fuentes": [
     {
      "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807001",
-     "id_fuente": null
-    },
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807003",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-administracion-laboral-y-compensacion-1886778985",
      "id_fuente": null
     }
    ],
    "inc": [],
    "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
+   "modalidad": "remoto",
+   "modalidad_literal": "Teletrabajo",
    "modalidad_por_confirmar": false,
-   "id": "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota",
-   "duplicados_hoy": 2,
+   "id": "politecnico grancolombiano|profesional de administracion laboral y compensacion|bogota",
+   "duplicados_hoy": 1,
    "desglose": [
     {
      "concepto": "origen de la empresa",
@@ -1553,26 +1549,31 @@
      "nota": "no se pudo determinar: no suma ni resta"
     },
     {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "6.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+     "concepto": "remoto confirmado en el cuerpo del aviso",
+     "puntos": 15,
+     "nota": "Teletrabajo"
     },
     {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 2 día(s)"
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "4.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
     }
    ],
-   "puntaje": -5,
+   "puntaje": 12,
    "nueva": false,
-   "visto_desde": "2026-12-05",
+   "visto_desde": "2026-10-12",
    "republicaciones": 0,
-   "reapariciones": 0,
+   "reapariciones": 4,
    "marcas": [
     "no apareció hoy en la fuente (2 de 3)"
    ],
-   "desaparecio": "2026-12-10",
-   "dias_publicada": 5
+   "desaparecio": "2026-12-11",
+   "dias_publicada": 60
   },
   {
    "cargo": "Coordinador de Administración de Personal y Planta / Nomina / Compensaciones",
@@ -4152,230 +4153,6 @@
    "reapariciones": 0,
    "desaparecio": "2026-10-27",
    "dias_publicada": 3
-  },
-  {
-   "cargo": "Head of Compensation & Benefits",
-   "empresa": "Yara International",
-   "empresa_anonima": false,
-   "ciudad": "Bogota, Capital District",
-   "salario": null,
-   "publicado": "2026-10-08",
-   "vigente_hasta": "2026-11-07",
-   "contrato": [
-    "FULL_TIME"
-   ],
-   "agencia": null,
-   "direccion": null,
-   "lat": 4.6533817,
-   "lon": -74.0836331,
-   "id_fuente": "4476204334",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "linkedin",
-     "url": "https://co.linkedin.com/jobs/view/head-of-compensation-benefits-at-yara-international-4476204334",
-     "id_fuente": "4476204334"
-    },
-    {
-     "fuente": "linkedin",
-     "url": "https://co.linkedin.com/jobs/view/head-of-compensation-benefits-at-yara-international-4475990907",
-     "id_fuente": "4475990907"
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [
-    "modalidad"
-   ],
-   "modalidad_fuente": "On-site",
-   "empleados": 15549,
-   "sede": "Oslo",
-   "modalidad": "On-site",
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "yara international|head of compensation benefits|bogota",
-   "duplicados_hoy": 2,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Head of Compensation & Benefits"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "job evaluation, pay equity"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "exige portuguese",
-     "puntos": -10,
-     "nota": "el perfil no lo domina — se muestra igual: muchos avisos lo piden como «deseable» y luego no lo evalúan"
-    }
-   ],
-   "puntaje": 27,
-   "nueva": false,
-   "visto_desde": "2026-10-09",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-10-26",
-   "dias_publicada": 17
-  },
-  {
-   "cargo": "Workers Compensation Case Manager",
-   "empresa": "HireHawk",
-   "empresa_anonima": true,
-   "ciudad": "Colombia",
-   "salario": null,
-   "publicado": "2026-10-21",
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": "HireHawk",
-   "direccion": null,
-   "lat": 4.099917,
-   "lon": -72.9088133,
-   "id_fuente": "4482142544",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "linkedin",
-     "url": "https://co.linkedin.com/jobs/view/workers-compensation-case-manager-at-hirehawk-4482142544",
-     "id_fuente": "4482142544"
-    }
-   ],
-   "inc": [
-    "salario",
-    "contrato"
-   ],
-   "deducidos": [
-    "modalidad",
-    "agencia"
-   ],
-   "modalidad_fuente": "Remote Solely",
-   "empleados": 19,
-   "sede": "Los Angeles, CA",
-   "modalidad": "remoto",
-   "modalidad_literal": "remote",
-   "modalidad_por_confirmar": false,
-   "id": "hirehawk|workers compensation case manager|colombia",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "el aviso no revela la empresa: no suma ni resta"
-    },
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "remote"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 2 día(s)"
-    },
-    {
-     "concepto": "empresa pequeña / etapa temprana",
-     "puntos": -8,
-     "nota": "19 empleados"
-    }
-   ],
-   "puntaje": 17,
-   "nueva": false,
-   "visto_desde": "2026-10-22",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-10-26",
-   "dias_publicada": 4
-  },
-  {
-   "cargo": "Analista Senior de Compensación",
-   "empresa": "Confidencial",
-   "empresa_anonima": true,
-   "ciudad": "Bogota, Capital District",
-   "salario": null,
-   "publicado": "2026-10-15",
-   "vigente_hasta": "2026-11-14",
-   "contrato": [
-    "FULL_TIME"
-   ],
-   "agencia": null,
-   "direccion": null,
-   "lat": 4.6533817,
-   "lon": -74.0836331,
-   "id_fuente": "4479162947",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "linkedin",
-     "url": "https://co.linkedin.com/jobs/view/analista-senior-de-compensaci%C3%B3n-at-money-inc-4479162947",
-     "id_fuente": "4479162947"
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [
-    "modalidad"
-   ],
-   "modalidad_fuente": "On-site",
-   "empleados": 936,
-   "sede": "New York, New York",
-   "modalidad": "On-site",
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|analista senior de compensacion|bogota#anon:0-0-2026-10-15",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desglose": [
-    {
-     "concepto": "multinacional estadounidense",
-     "puntos": -5,
-     "nota": "New York, New York"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 7,
-   "nueva": false,
-   "visto_desde": "2026-10-16",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "desaparecio": "2026-10-26",
-   "dias_publicada": 10
   }
  ],
  "avisos_pendientes": 0
