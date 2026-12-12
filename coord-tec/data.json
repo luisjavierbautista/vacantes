@@ -1,18 +1,18 @@
 {
  "busqueda": "coord-tec",
- "corrida": "2026-12-11",
- "corrida_hora": "2026-12-11 04:30",
+ "corrida": "2026-12-12",
+ "corrida_hora": "2026-12-12 04:11",
  "fuentes": {
   "elempleo": {
-   "avisos": 200,
+   "avisos": 0,
    "error": null
   },
   "computrabajo": {
-   "avisos": 45,
+   "avisos": 43,
    "error": null
   },
   "workday": {
-   "avisos": 8,
+   "avisos": 10,
    "error": null
   },
   "greenhouse": {
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 0,
+   "avisos": 4,
    "error": null
   },
   "apify_linkedin": {
@@ -30,84 +30,213 @@
  },
  "fallos": [
   {
+   "url": "https://www.elempleo.com/colombia/files/sitemap/sitemap-resultados-cargo.xml",
+   "motivo": "HTTP 502"
+  },
+  {
+   "url": "https://www.elempleo.com/colombia/files/sitemap/sitemap-resultados-ciudad-cargo.xml",
+   "motivo": "HTTP 502"
+  },
+  {
+   "url": "https://www.elempleo.com/co/ofertas-empleo/area-sistemas-tecnologia",
+   "motivo": "HTTP 502"
+  },
+  {
+   "url": "https://www.elempleo.com/co/ofertas-empleo/area-docencia",
+   "motivo": "HTTP 502"
+  },
+  {
+   "url": "https://www.elempleo.com/co/ofertas-empleo/area-proyectos-analisis-desarrollo-gestion-afines",
+   "motivo": "HTTP 502"
+  },
+  {
+   "url": "https://www.elempleo.com/co/ofertas-empleo/area-administrativa-financiera",
+   "motivo": "HTTP 502"
+  },
+  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 253,
- "descartados": 108,
+ "avisos_recogidos": 57,
+ "descartados": 34,
  "fusionados": [
   {
-   "conservado": "Administrador de base de datos",
-   "absorbido": "ADMINISTRADOR SENIOR DE BASE DE DATOS- CIUDAD BARRANQUILLA",
+   "conservado": "Docente de Tecnología e Informática",
+   "absorbido": "Docente en Tecnología e Informática Bilingüe Nivel B1",
    "parecido": 0.6
   }
  ],
  "nuevas": [
-  "finanzauto|ingeniero devops analista senior de infraestructura administrador de sistemas terraform|bogota",
-  "tivit|administrador de sistemas operativos windows linux|bogota",
-  "ramedicas|coordinador tecnico|bogota",
-  "empresa no revelada|coordinador nacional de servicio al cliente empresa de transporte de carga|bogota#anon:8000001-10000000-2026-12-10",
-  "ocupar temporales|ingeniero de sistemas e infraestructura|bogota",
-  "empresa no revelada|coordinador de calidad de software|bogota#anon:8000001-10000000-2026-12-10",
-  "empresa no revelada|coordinador de planeacion y control operativo|bogota#anon:0-0-2026-12-10",
-  "empresa no revelada|director de proyectos y operaciones de servicios ti|bogota#anon:0-0-2026-12-10",
-  "indra|gerente de proyectos ti pmp itil|bogota",
-  "indra|jefe de servicios ti itil mesa de servicio|bogota",
-  "empresa no revelada|coordinador de proyectos|bogota#anon:0-0-2026-12-10",
-  "empresa no revelada|coordinador soc|bogota#anon:0-0-2026-11-20"
+  "gi|coordinador de proyectos de archivistica gestion documental bogota chapinero|bogota",
+  "soluciones horizonte|coordinador administrativo financiero y de recursos humanos|bogota",
+  "innova schools|profesor tecnologia zipaquira|bogota alrededores",
+  "comunidad de hermanos maristas de la ensenanza|docente de tecnologia e informatica|bogota",
+  "liceo matovelle|docente ciencias y tecnologia|bogota"
  ],
  "reaparecidas": [
-  "janus|coordinador de sistemas|bogota",
-  "laboratorio microanalisis integral|coordinador a sistemas infraestructura|valle del cauca",
-  "construcciones buenvivir|coordinador tecnico de garantias e interventorias|bogota",
-  "reforplas|residente de obra y coordinador tecnico de instalacion|bogota"
+  "igniweb|ingeniero de sistemas certificado en drupal maestria en gerencia proyectos o telecomunicacion|quindio",
+  "maz manuela alvarez|coordinadora administrativa|bogota",
+  "innova schools|profesor robotica informatica tecnologia o afines|bogota alrededores",
+  "outsourcing su vinculo|coordinador de proyecto profesional ii|bogota",
+  "expro|ingeniero de sistemas|bogota",
+  "e dea networks|ingeniero de sistemas postventa|bogota"
  ],
  "ausentes": [
   "aritmetika|coordinador de tecnologia|bogota",
-  "adecco|coordinador administrativo y de talento humano|bogota",
-  "cinte|coordinador de servicios staffing y outsourcing|bogota",
+  "empresa no revelada|especialista de soporte power platform|#anon:0-0-2026-12-07",
+  "cinte|administrador de plataformas weblogic|bogota",
+  "tsg the it experts|administrador de plataformas de almacenamiento y respaldos|bogota",
+  "sisa|administrador de base de datos|bogota",
+  "michael page international|coordinador tecnico de calidad sector farmaceutico|bogota",
+  "empresa no revelada|coordinador de infraestructura tecnologica bases de datos|bogota#anon:5500001-6000000-2026-11-11",
+  "axity|coordinador de soporte en sitio y mesa de ayuda|bogota",
+  "empresa no revelada|coordinador de tecnologia e infraestructura ti|bogota#anon:4500001-5500000-2026-10-20",
+  "empresa no revelada|docente de tecnologia y robotica|bogota alrededores#anon:5500001-6000000-2026-10-19",
+  "ospinas|coordinador tecnico|bogota",
+  "tivit|administrador de sistemas operativos windows linux|bogota",
+  "manpower|coordinador de sostenibilidad y economia circular|bogota",
+  "agencia de empleo colsubsidio|docente de tecnologia e informatica|bogota",
+  "empresa no revelada|jefe de tecnologia|bogota#anon:10000001-12500000-2026-11-25",
+  "empresa no revelada|administrador de plataformas y redes tecnologicas|bogota#anon:4500001-5500000-2026-12-04",
+  "metro linea 1|administrador de plataforma lms y formacion organizacional|bogota",
+  "talycap global|administrador de plataformas windows senior|bogota",
+  "empresa no revelada|coordinador tecnico de proyectos|bogota#anon:0-0-2026-11-04",
+  "tivit|coordinador de infraestructura ti|bogota",
+  "selcomp ingenieria|coordinador de mesa de servicios|bogota",
+  "tivit|coordinador de soporte it|bogota",
+  "empresa no revelada|coordinador de proyectos ti|bogota#anon:0-0-2026-11-18",
+  "empresa no revelada|coordinador de soporte en sitio|bogota#anon:0-0-2026-11-23",
+  "empresa no revelada|coordinador de soporte en sitio|bogota#anon:0-0-2026-10-20",
+  "empresa no revelada|coordinador de soporte en sitio|bogota#anon:0-0-2026-10-13",
+  "adecco|especialista de soporte de desarrollo back office crm y atencion al cliente|",
+  "novatec|lider de soporte e infraestructura|bogota",
+  "empresa no revelada|coordinador de sistemas|bogota#anon:0-0-2026-10-19",
+  "ramedicas|coordinador tecnico|bogota",
+  "talent speakers|jefe de tiendas cafe retail premium y lujo|bogota",
+  "talycap global|administrador de bases de datos sql server especialista en seguridad|bogota",
+  "empresa no revelada|coordinador nacional de servicio al cliente empresa de transporte de carga|bogota#anon:8000001-10000000-2026-12-10",
   "grm|coordinador de proyecto gestion documental|bogota alrededores",
   "medilaboral ips|coordinador a administrativo ips|bogota",
   "empresa no revelada|ingeniero de bases de datos senior|bogota#anon:5500001-6000000-2026-12-09",
-  "cun|lider escuela ingeniera de sistemas|bogota",
+  "indra|administrador a de bases de datos sql server|bogota",
   "virtual7|cloud devsecops engineer software supply chain security|homeoffice",
-  "igniweb|ingeniero de sistemas certificado en drupal maestria en gerencia proyectos o telecomunicacion|quindio",
+  "empresa no revelada|docente de tecnologia e informatica|bogota#anon:0-0-2026-12-07",
+  "gimnasio marie curie|docente de tecnologia y robotica inicio|bogota",
+  "jahv mc gregor|coordinador tecnico de conectividad wan y man|bogota",
+  "jahv mc gregor|coordinador tecnico de interventoria de telecomunicaciones wan o lan|bogota",
+  "empresa no revelada|coordinador tecnico y territorial|bogota#anon:0-0-2026-10-26",
+  "construcciones buen vivir|coordinador tecnico de garantias e interventorias|bogota",
+  "construcciones buenvivir|coordinador tecnico de garantias e interventorias|bogota",
+  "construcciones buen vivir|coordinador tecnico de obra|bogota",
+  "temporizar servicios temporales|administrador de infraestructura senior sector tecnologia experto linux windows|bogota",
+  "empresa no revelada|administrador de seguridad de bases de datos imperva|bogota#anon:6000001-8000000-2026-11-06",
+  "credibanco|administrador de bases de datos|bogota",
+  "universidad central|coordinador de pedagogia virtual|bogota",
   "agencia de empleo y fomento empresarial compensar|coordinador de servicio al cliente girardot ref 743|bogota alrededores",
-  "colombiana de servicios de valor agregado y telematicos colvatel|coordinador de proyectos corporativos|bogota",
+  "empresa no revelada|coordinador contable y administrativo para agencia de seguros 100 bta|bogota#anon:5500001-6000000-2026-11-24",
+  "selcomp ingenieria|coordinador mesa de servicio|bogota",
+  "empresa no revelada|coordinador de bienestar y sostenibilidad|bogota alrededores#anon:4500001-5500000-2026-10-21",
+  "empresa no revelada|coordinador de ciencias naturales|bogota#anon:6000001-8000000-2026-11-03",
+  "empresa no revelada|coordinador de proyectos|bogota#anon:8000001-10000000-2026-11-12",
+  "empresa no revelada|coordinador de proyectos|bogota#anon:4000001-4500000-2026-10-14",
+  "empresa no revelada|coordinador de transformacion|bogota alrededores#anon:3500001-4000000-2026-10-22",
+  "empresa no revelada|coordinador de mesa de ayuda y soporte en sitio|bogota alrededores#anon:4500001-5500000-2026-11-12",
+  "colsof|coordinador mesa de servicios|bogota",
+  "empresa no revelada|coordinador de proyectos|bogota#anon:4500001-5500000-2026-10-21",
+  "termotecnica coindustrial|coordinador de seguridad e infraestructura|bogota",
+  "empresa no revelada|ingeniero administrador base de datos|bogota#anon:4000001-4500000-2026-11-30",
   "sales marketing outsourcing|ingeniero de sistemas gachancipa|bogota",
-  "selcomp ingenieria|administrador de actualizacion de equipos ti|bogota",
+  "adecco|jefe de ciberseguridad e infraestructura tecnologica|bogota",
+  "empresa no revelada|profesional gestion sistemas de informacion y analitica|bogota#anon:4500001-5500000-2026-12-03",
+  "empresa no revelada|profesional de infraestructura ti windows server y linux|bogota#anon:3500001-4000000-2026-10-14",
+  "empresa no revelada|coordinador de cumplimiento|bogota#anon:5500001-6000000-2026-11-03",
+  "empresa no revelada|coordinador de laboratorio|bogota#anon:4000001-4500000-2026-11-10",
+  "sonda|coordinador de proyectos|bogota",
   "porcicultores apa|coordinador administrativo|antioquia",
+  "empresa no revelada|coordinador de calidad de software|bogota#anon:8000001-10000000-2026-12-10",
+  "duquesa|coordinador de infraestructura y sistemas|bogota",
+  "pear solutions|coordinador de soporte en sitio con certificacion intermedia itil v 4|bogota",
+  "agencia de empleo cafam|coordinador de infraestructura|bogota",
+  "empresa no revelada|coordinador de planeacion y control operativo|bogota#anon:0-0-2026-12-10",
   "universidad cooperativa|coordinador de programa por municipio campus monteria proyecto nacional|bogota",
+  "empresa no revelada|director de proyectos y operaciones de servicios ti|bogota#anon:0-0-2026-12-10",
+  "colegio cardenal sancha bogota|docente de tecnologia e informatica primaria|bogota",
+  "indra|gerente de proyectos ti pmp itil|bogota",
   "empresa no revelada|ingeniero de infraestructura ti vmware|bogota#anon:8000001-10000000-2026-12-07",
+  "indra|jefe de servicios ti itil mesa de servicio|bogota",
+  "reforplas|residente de obra y coordinador tecnico de instalacion|bogota",
+  "empresa no revelada|coordinador de proyectos|bogota#anon:0-0-2026-12-10",
+  "empresa no revelada|coordinador de proyectos pmo|#anon:0-0-2026-11-06",
   "empresa no revelada|coordinador de proyectos tecnologicos pmo|#anon:0-0-2026-10-19",
-  "selectline|kundenorientierter 1st level support anwendertrainer fur unsere juwelier software|oberhausen",
+  "empresa no revelada|coordinador de soporte de microinformatica|bogota#anon:0-0-2026-12-07",
   "addepar1|manager software development|edinburgh",
-  "caronsale|sales manager automotive software alpha online|stuttgart",
-  "caronsale|sales manager automotive software alpha online|munich",
-  "caronsale|sales manager automotive software alpha online|frankfurt am main",
-  "caronsale|sales manager automotive software alpha online|koln",
   "swisspeak partners|software test engineer|remoto",
-  "mandl executives experts|spezialist it service software paketierung|munich",
-  "empresa no revelada|coordinador medico servicios ambulatorios|bogota#anon:0-0-2026-11-26",
+  "empresa no revelada|coordinador sap basis|bogota#anon:18000001-21000000-2026-11-24",
+  "empresa no revelada|coordinador mesa de ayuda|bogota#anon:4500001-5500000-2026-10-16",
+  "manpower|coordinador de it service desk|bogota",
+  "gimnasio marie curie|docente tecnologia|bogota",
+  "empresa no revelada|administrador base de datos|bogota#anon:0-0-2026-12-01",
+  "empresa no revelada|administrador base de datos sr|bogota#anon:0-0-2026-12-02",
+  "empresa no revelada|coordinador biomedico|bogota#anon:0-0-2026-11-23",
+  "empresa no revelada|coordinador de transformacion digital|#anon:0-0-2026-11-05",
   "aika soluciones|coordinador administrativo y financiero|bogota",
+  "metro linea 1|coordinador de transporte y aduanas|bogota",
+  "accuracy brain logistics|coordinador director de obra|bogota",
+  "agencia de empleo cafam|coordinador inhouse de seguridad privada|bogota",
+  "empresa no revelada|coordinador noc|bogota#anon:0-0-2026-11-25",
+  "empresa no revelada|coordinador operativo carga internacional|bogota#anon:0-0-2026-11-13",
+  "empresa no revelada|coordinador soc|bogota#anon:0-0-2026-11-20",
+  "alqueria|coordinador de mantenimiento y proyectos|bogota",
+  "empresa no revelada|coordinador de mesa de ayuda|bogota#anon:0-0-2026-11-12",
   "globalem|coordinador de proyectos villa casanare|bogota",
-  "empresa no revelada|coordinador de sede|bogota#anon:0-0-2026-11-10",
+  "empresa no revelada|coordinador de servicio y gestion de proyectos|bogota#anon:6000001-8000000-2026-10-16",
+  "construcciones planificadas|coordinador senior de transformacion digital obra|bogota",
+  "prodimedica natural bioenergetica sututuava|coordinador de contenido y proyectos digitales|bogota",
+  "empresa no revelada|coordinador de gestion documental|bogota#anon:0-0-2026-11-11",
   "saitemp|coordinador de proyectos turisticos|antioquia",
+  "selcomp ingenieria|coordinadores tecnicos de soporte en sitio nacional|bogota",
+  "gla education|docente tecnologia y matematicas|bogota alrededores",
+  "ocupar temporales|director de sistemas y tecnologia soporte tecnico o erp|bogota",
+  "comunidad de hermanos maristas de la ensenanza|docente en tecnologia e informatica nivel b1|bogota",
+  "agencia de empleo cafam|especialista en infraestructura ti|bogota",
+  "empresa no revelada|gerente de proyectos de infraestructura tecnologica y telecomunicaciones|bogota#anon:0-0-2026-10-14",
+  "adecco|gerente de tecnologia ti sistemas y tecnologia|bogota",
   "inversiones celefrey|ingeniero de sistemas|bogota",
+  "transportes especiales f s g|ingeniero de sistemas|bogota",
+  "bbva|lider de proyectos de datos y analitica bbva seguros|bogota",
   "empresa no revelada|oficial de tecnologia|bogota#anon:0-0-2026-11-23",
-  "innova schools|profesor robotica informatica tecnologia o afines|bogota alrededores",
+  "cafam|profesor tecnologia jornada complementaria tabio|bogota alrededores",
+  "empresa no revelada|tecnico coordinador auditores de servicio|bogota#anon:0-0-2026-11-09",
+  "empresa no revelada|coordinador de operaciones|bogota#anon:0-0-2026-11-25",
+  "empresa no revelada|coordinador de operaciones|bogota#anon:0-0-2026-11-24",
   "michael page international|coordinador de proyectos|bogota",
-  "frisson technologies|coordinador de gestion documental|bogota",
-  "productividad empresarial|coordinador del area informatica y tecnologia puente aranda|bogota",
-  "expro|ingeniero de sistemas|bogota",
+  "tiba|coordinador operativo|bogota",
+  "agencia de empleo y fomento empresarial compensar|coordinador de infraestructura y mantenimiento distritoalamoda 39|bogota",
+  "quick help|coordinador de proyecto ultima milla|bogota",
+  "ecomlab|coordinador de procesos y proyectos coordinador de proyectos|bogota",
+  "empresa no revelada|gerente senior de tecnologia sistemas e integraciones|bogota#anon:0-0-2026-11-18",
+  "axa colpatria|administrador de ambientes ti|",
+  "empresa no revelada|coordinador de proyecto infraestructura tecnologica|bogota#anon:0-0-2026-10-21",
+  "empresa no revelada|coordinador mesa de ayuda|bogota#anon:0-0-2026-12-02",
+  "empresa no revelada|coordinador dealers tecnologia|bogota#anon:0-0-2026-12-07",
+  "fe y alegria d nacional|docente tecnologia e informatica licenciado|bogota",
+  "empresa no revelada|especialista de sistemas integrados de gestion|bogota#anon:0-0-2026-10-29",
+  "empresa no revelada|ingenerio de ti en odoo|bogota#anon:0-0-2026-11-26",
+  "empresa no revelada|profesor hora catedra maestria en educacion stem|#anon:0-0-2026-10-26",
+  "empresa no revelada|coordinador de laboratorio de mantenimiento ingeniero biomedico|bogota#anon:3000001-3500000-2026-10-25",
+  "empresa no revelada|coordinador control de inventarios|bogota#anon:3000001-3500000-2026-11-25",
+  "epik asociados|coordinador de servicio al cliente|bogota",
+  "camara de comercio de bta|docente base de datos especializacion|bogota",
+  "eficacia|lider de procesos productivos|bogota",
+  "pro talenti|docente informatica tocancipa|bogota alrededores",
   "soluciones horizonte|coordinador de recursos humanos bogota tecnologia|bogota",
   "cruz roja colombiana seccional cundinamarca y bogota|ingeniero de sistemas|bogota",
-  "suncolombia|ingeniero de proyectos instalaciones de sistemas solares fotovoltaicos|bogota"
+  "colegio principado campestre|docente de matematicas o tecnologia|bogota alrededores",
+  "centro de empleo y talento colsubsidio|docente tecnologia bogota media jornada jec colsubsidio|bogota",
+  "agencia de empleo cafam|lider de sistemas|bogota"
  ],
- "republicadas": [
-  "centro de empleo y talento colsubsidio|docente de tecnologia e informatica|bogota"
- ],
+ "republicadas": [],
  "vigentes": [
   {
    "cargo": "Coordinador(a) de Tecnología - Bogotá",
@@ -166,13 +295,13 @@
     }
    ],
    "puntaje": 59,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -207,7 +336,8 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "ciudad sin publicar",
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "id": "empresa no revelada|especialista de soporte power platform|#anon:0-0-2026-12-07",
    "duplicados_hoy": 1,
@@ -234,7 +364,7 @@
     }
    ],
    "puntaje": 52,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
@@ -292,11 +422,14 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-22",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador de Plataformas de Almacenamiento y Respaldos",
@@ -357,11 +490,14 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-28",
    "republicaciones": 1,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador de base de datos",
@@ -423,11 +559,14 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 1,
-   "reapariciones": 3
+   "reapariciones": 3,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador Técnico de Calidad - Sector Farmacéutico",
@@ -483,11 +622,14 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-14",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Infraestructura Tecnológica / Bases de Datos / Bogotá",
@@ -524,7 +666,8 @@
    "id": "empresa no revelada|coordinador de infraestructura tecnologica bases de datos|bogota#anon:5500001-6000000-2026-11-11",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -544,7 +687,7 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-11",
    "republicaciones": 0,
@@ -604,11 +747,14 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-26",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Tecnología e Infraestructura TI",
@@ -645,7 +791,8 @@
    "id": "empresa no revelada|coordinador de tecnologia e infraestructura ti|bogota#anon:4500001-5500000-2026-10-20",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -665,7 +812,7 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-20",
    "republicaciones": 0,
@@ -708,7 +855,8 @@
    "id": "empresa no revelada|docente de tecnologia y robotica|bogota alrededores#anon:5500001-6000000-2026-10-19",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -728,7 +876,7 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-20",
    "republicaciones": 0,
@@ -797,12 +945,12 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 49,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -861,11 +1009,14 @@
     }
    ],
    "puntaje": 49,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-02",
    "republicaciones": 1,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador de Sistemas Operativos / Windows - Linux",
@@ -922,11 +1073,14 @@
     }
    ],
    "puntaje": 47,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Sostenibilidad y Economía Circular en Bogota",
@@ -985,74 +1139,14 @@
     }
    ],
    "puntaje": 39,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-20",
    "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Docente de Tecnología e Informática Bilingüe",
-   "empresa": "AGENCIA DE EMPLEO COLSUBSIDIO",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 6000001.0,
-    "max": 8000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-12-01",
-   "vigente_hasta": "2027-01-30",
-   "contrato": "TEMPORARY",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/docente-de-tecnologia-e-informatica-bilingue-1886805553",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
-   "modalidad_por_confirmar": false,
-   "id": "agencia de empleo colsubsidio|docente de tecnologia e informatica|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Docente de Tecnología e Informática Bilingüe"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "programacion, robotica"
-    },
-    {
-     "concepto": "salario publicado igual o sobre $4.000.000",
-     "puntos": 12,
-     "nota": "8.000.000 COP"
-    },
-    {
-     "concepto": "exige ingles b2",
-     "puntos": -10,
-     "nota": "el perfil no lo domina — se muestra igual: muchos avisos lo piden como «deseable» y luego no lo evalúan"
-    }
-   ],
-   "puntaje": 39,
-   "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-02",
-   "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Docente de Tecnología e Informática Bilingüe",
@@ -1123,6 +1217,72 @@
    "reapariciones": 1
   },
   {
+   "cargo": "Docente de Tecnología e Informática Bilingüe",
+   "empresa": "AGENCIA DE EMPLEO COLSUBSIDIO",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 6000001.0,
+    "max": 8000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-01",
+   "vigente_hasta": "2027-01-30",
+   "contrato": "TEMPORARY",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/docente-de-tecnologia-e-informatica-bilingue-1886805553",
+     "id_fuente": null
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "agencia de empleo colsubsidio|docente de tecnologia e informatica|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Docente de Tecnología e Informática Bilingüe"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "programacion, robotica"
+    },
+    {
+     "concepto": "salario publicado igual o sobre $4.000.000",
+     "puntos": 12,
+     "nota": "8.000.000 COP"
+    },
+    {
+     "concepto": "exige ingles b2",
+     "puntos": -10,
+     "nota": "el perfil no lo domina — se muestra igual: muchos avisos lo piden como «deseable» y luego no lo evalúan"
+    }
+   ],
+   "puntaje": 39,
+   "ausencias": 1,
+   "nueva": false,
+   "visto_desde": "2026-12-02",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
+  },
+  {
    "cargo": "Jefe de Tecnología",
    "empresa": "CONFIDENTIAL",
    "empresa_anonima": true,
@@ -1157,7 +1317,8 @@
    "id": "empresa no revelada|jefe de tecnologia|bogota#anon:10000001-12500000-2026-11-25",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1182,7 +1343,7 @@
     }
    ],
    "puntaje": 39,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-25",
    "republicaciones": 0,
@@ -1225,7 +1386,8 @@
    "id": "empresa no revelada|administrador de plataformas y redes tecnologicas|bogota#anon:4500001-5500000-2026-12-04",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1240,7 +1402,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-05",
    "republicaciones": 0,
@@ -1293,11 +1455,14 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador de Plataformas Windows - Senior",
@@ -1348,11 +1513,14 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-04",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador Técnico de Proyectos",
@@ -1386,7 +1554,8 @@
    "id": "empresa no revelada|coordinador tecnico de proyectos|bogota#anon:0-0-2026-11-04",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1406,7 +1575,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-04",
    "republicaciones": 0,
@@ -1462,11 +1631,14 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-23",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Mesa de Servicios",
@@ -1517,11 +1689,14 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-05",
    "republicaciones": 1,
-   "reapariciones": 3
+   "reapariciones": 3,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Sistemas",
@@ -1584,8 +1759,7 @@
    "nueva": false,
    "visto_desde": "2026-10-16",
    "republicaciones": 0,
-   "reapariciones": 7,
-   "reaparecida": true
+   "reapariciones": 7
   },
   {
    "cargo": "Coordinador de Soporte IT - Bogotá (Vacante exclusiva para personas con discapacidad)",
@@ -1637,11 +1811,14 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-09-01",
    "republicaciones": 3,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de proyectos TI",
@@ -1676,7 +1853,8 @@
    "id": "empresa no revelada|coordinador de proyectos ti|bogota#anon:0-0-2026-11-18",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1696,7 +1874,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-19",
    "republicaciones": 0,
@@ -1734,7 +1912,8 @@
    "id": "empresa no revelada|coordinador de soporte en sitio|bogota#anon:0-0-2026-11-23",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1754,7 +1933,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-23",
    "republicaciones": 0,
@@ -1792,7 +1971,8 @@
    "id": "empresa no revelada|coordinador de soporte en sitio|bogota#anon:0-0-2026-10-20",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1812,7 +1992,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-21",
    "republicaciones": 0,
@@ -1850,7 +2030,8 @@
    "id": "empresa no revelada|coordinador de soporte en sitio|bogota#anon:0-0-2026-10-13",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1870,7 +2051,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-14",
    "republicaciones": 0,
@@ -1911,7 +2092,8 @@
    "modalidad_literal": "Remota",
    "modalidad_por_confirmar": false,
    "marcas": [
-    "ciudad sin publicar"
+    "ciudad sin publicar",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "id": "adecco|especialista de soporte de desarrollo back office crm y atencion al cliente|",
    "duplicados_hoy": 1,
@@ -1938,7 +2120,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-20",
    "republicaciones": 0,
@@ -1998,11 +2180,14 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-09-04",
    "republicaciones": 5,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "coordinador de sistemas",
@@ -2036,7 +2221,8 @@
    "id": "empresa no revelada|coordinador de sistemas|bogota#anon:0-0-2026-10-19",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -2056,7 +2242,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-20",
    "republicaciones": 0,
@@ -2112,11 +2298,14 @@
     }
    ],
    "puntaje": 35,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Jefe de Tiendas: Café, Retail Premium y Lujo",
@@ -2168,11 +2357,14 @@
     }
    ],
    "puntaje": 35,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador de Bases de Datos SQL Server — Especialista en Seguridad // Hibrido en Bogotà",
@@ -2226,37 +2418,40 @@
     }
    ],
    "puntaje": 34,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
-   "cargo": "Coordinador Administrativo y de Talento Humano",
-   "empresa": "Adecco Colombia S.A.",
+   "cargo": "Coordinador de Proyectos de Archivística - Gestión Documental / Bogotá – Chapinero",
+   "empresa": "Gi Group Colombia",
    "empresa_anonima": false,
    "ciudad": "Bogotá, D.C.",
    "salario": {
-    "min": 5000000.0,
-    "max": 5000000.0,
+    "min": 4000000.0,
+    "max": 4000000.0,
     "moneda": "COP",
     "periodo": "MONTH"
    },
-   "publicado": "2026-12-07",
-   "vigente_hasta": "2027-02-05",
+   "publicado": "2026-12-11",
+   "vigente_hasta": "2027-02-09",
    "contrato": "FULL_TIME",
    "agencia": null,
    "direccion": null,
    "lat": null,
    "lon": null,
-   "id_fuente": "F9FF1FBA81D6FD54",
+   "id_fuente": "99F2D7676902E121",
    "pais": null,
    "fuentes": [
     {
      "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-administrativo-y-de-talento-humano-en-bogota-dc-039B6B8DC078D8AB61373E686DCF3405",
-     "id_fuente": "F9FF1FBA81D6FD54"
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-de-proyectos-de-archivistica-gestion-documental-bogota-chapinero-en-bogota-dc-CCBB14225E3A922261373E686DCF3405",
+     "id_fuente": "99F2D7676902E121"
     }
    ],
    "inc": [],
@@ -2264,7 +2459,7 @@
    "modalidad": "presencial",
    "modalidad_literal": "presencial",
    "modalidad_por_confirmar": false,
-   "id": "adecco|coordinador administrativo y de talento humano|bogota",
+   "id": "gi|coordinador de proyectos de archivistica gestion documental bogota chapinero|bogota",
    "duplicados_hoy": 1,
    "desglose": [
     {
@@ -2275,12 +2470,12 @@
     {
      "concepto": "el cuerpo menciona la técnica del oficio",
      "puntos": 12,
-     "nota": "excel"
+     "nota": "gestion documental"
     },
     {
      "concepto": "salario publicado igual o sobre $4.000.000",
      "puntos": 12,
-     "nota": "5.000.000 COP"
+     "nota": "4.000.000 COP"
     },
     {
      "concepto": "publicada hace menos de 3 días",
@@ -2289,80 +2484,11 @@
     }
    ],
    "puntaje": 34,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-12",
    "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
-  },
-  {
-   "cargo": "Coordinador de servicios staffing y outsourcing",
-   "empresa": "Cinte Colombia SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 5500001.0,
-    "max": 6000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-09-24",
-   "vigente_hasta": "2027-02-05",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-servicios-staffing-y-outsourcing-1886807686",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "híbrido",
-   "modalidad_literal": "Hibrido",
-   "modalidad_por_confirmar": false,
-   "id": "cinte|coordinador de servicios staffing y outsourcing|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "itil"
-    },
-    {
-     "concepto": "salario publicado igual o sobre $4.000.000",
-     "puntos": 12,
-     "nota": "6.000.000 COP"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 1 día(s)"
-    }
-   ],
-   "puntaje": 34,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-10-13",
-   "republicaciones": 1,
-   "reapariciones": 2,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
+   "reapariciones": 0
   },
   {
    "cargo": "Coordinador(a) Nacional de Servicio al Cliente Empresa de Transporte de Carga",
@@ -2399,7 +2525,8 @@
    "id": "empresa no revelada|coordinador nacional de servicio al cliente empresa de transporte de carga|bogota#anon:8000001-10000000-2026-12-10",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -2424,8 +2551,8 @@
     }
    ],
    "puntaje": 34,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -2487,13 +2614,13 @@
     }
    ],
    "puntaje": 34,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -2555,13 +2682,13 @@
     }
    ],
    "puntaje": 34,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-17",
    "republicaciones": 3,
    "reapariciones": 3,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -2614,12 +2741,12 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 34,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -2662,7 +2789,7 @@
    "duplicados_hoy": 1,
    "marcas": [
     "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "desglose": [
     {
@@ -2682,74 +2809,11 @@
     }
    ],
    "puntaje": 34,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0
-  },
-  {
-   "cargo": "Lider escuela ingeniera de sistemas",
-   "empresa": "CUN",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 4000001.0,
-    "max": 4500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-29",
-   "vigente_hasta": "2027-01-01",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/lider-escuela-ingeniera-de-sistemas-1886787012",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "cun|lider escuela ingeniera de sistemas|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "gestion de proyectos"
-    },
-    {
-     "concepto": "salario publicado igual o sobre $4.000.000",
-     "puntos": 12,
-     "nota": "4.500.000 COP"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 1 día(s)"
-    }
-   ],
-   "puntaje": 34,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-10-29",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
   },
   {
    "cargo": "Administrador/a de Bases de Datos SQL Server (DBA)",
@@ -2800,11 +2864,14 @@
     }
    ],
    "puntaje": 27,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-22",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
@@ -2840,7 +2907,7 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "id": "virtual7|cloud devsecops engineer software supply chain security|homeoffice",
    "duplicados_hoy": 1,
@@ -2867,7 +2934,7 @@
     }
    ],
    "puntaje": 27,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-05",
    "republicaciones": 1,
@@ -2934,8 +3001,7 @@
    "nueva": false,
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Docente Bilingüe de Tecnología e Informática - (Año Escolar 2027)",
@@ -2970,7 +3036,8 @@
    "id": "empresa no revelada|docente de tecnologia e informatica|bogota#anon:0-0-2026-12-07",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -2995,7 +3062,7 @@
     }
    ],
    "puntaje": 27,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
@@ -3055,11 +3122,14 @@
     }
    ],
    "puntaje": 27,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-23",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Ingeniero de sistemas certificado en drupal - Maestria en Gerencia Proyectos o Telecomunicacion",
@@ -3091,8 +3161,7 @@
    "modalidad_literal": "Remoto",
    "modalidad_por_confirmar": false,
    "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
+    "remoto fuera de Colombia, contratación por confirmar"
    ],
    "id": "igniweb|ingeniero de sistemas certificado en drupal maestria en gerencia proyectos o telecomunicacion|quindio",
    "duplicados_hoy": 1,
@@ -3114,11 +3183,12 @@
     }
    ],
    "puntaje": 27,
-   "ausencias": 2,
+   "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-10-17",
    "republicaciones": 0,
-   "reapariciones": 6
+   "reapariciones": 7,
+   "reaparecida": true
   },
   {
    "cargo": "COORDINADOR TÉCNICO DE CONECTIVIDAD WAN Y MAN",
@@ -3165,11 +3235,14 @@
     }
    ],
    "puntaje": 25,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-07",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "COORDINADOR TÉCNICO DE INTERVENTORIA DE TELECOMUNICACIONES WAN O LAN",
@@ -3216,11 +3289,14 @@
     }
    ],
    "puntaje": 25,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-28",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador Técnico Y Territorial",
@@ -3255,7 +3331,8 @@
    "id": "empresa no revelada|coordinador tecnico y territorial|bogota#anon:0-0-2026-10-26",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -3270,7 +3347,7 @@
     }
    ],
    "puntaje": 25,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-26",
    "republicaciones": 0,
@@ -3321,11 +3398,14 @@
     }
    ],
    "puntaje": 25,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador Técnico de Garantías e Interventorias",
@@ -3372,12 +3452,14 @@
     }
    ],
    "puntaje": 25,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
    "reapariciones": 5,
-   "reaparecida": true
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador técnico de obra",
@@ -3424,11 +3506,14 @@
     }
    ],
    "puntaje": 25,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-28",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador de Infraestructura Senior - Sector tecnología Experto Linux Windows",
@@ -3477,11 +3562,14 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-11",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador de seguridad de bases de datos IMPERVA",
@@ -3518,7 +3606,8 @@
    "id": "empresa no revelada|administrador de seguridad de bases de datos imperva|bogota#anon:6000001-8000000-2026-11-06",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -3533,7 +3622,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-06",
    "republicaciones": 0,
@@ -3588,11 +3677,14 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-07",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "COORDINADOR DE PEDAGOGÍA VIRTUAL",
@@ -3646,11 +3738,14 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-17",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "COORDINADOR DE SERVICIO AL CLIENTE/GIRARDOT REF. 1626381806-743",
@@ -3706,13 +3801,13 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
    "reapariciones": 2,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -3750,7 +3845,8 @@
    "id": "empresa no revelada|coordinador contable y administrativo para agencia de seguros 100 bta|bogota#anon:5500001-6000000-2026-11-24",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -3770,74 +3866,11 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-24",
    "republicaciones": 0,
    "reapariciones": 0
-  },
-  {
-   "cargo": "Coordinador De Proyectos Corporativos. - Bogotá",
-   "empresa": "COMPAÑIA COLOMBIANA DE SERVICIOS DE VALOR AGREGADO Y TELEMATICOS COLVATEL S.A.",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 4762000.0,
-    "max": 4762000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-11-12",
-   "vigente_hasta": "2027-01-11",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "F07A1CA8F3CB9F05",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-de-proyectos-corporativos-bogota-en-bogota-dc-42977DE23DF8C0EC61373E686DCF3405",
-     "id_fuente": "F07A1CA8F3CB9F05"
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "colombiana de servicios de valor agregado y telematicos colvatel|coordinador de proyectos corporativos|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "gestion de proyectos, gestion documental"
-    },
-    {
-     "concepto": "salario publicado igual o sobre $4.000.000",
-     "puntos": 12,
-     "nota": "4.762.000 COP"
-    }
-   ],
-   "puntaje": 24,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-13",
-   "republicaciones": 0,
-   "reapariciones": 3,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
   },
   {
    "cargo": "Coordinador Mesa de Servicio",
@@ -3893,11 +3926,14 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-11",
    "republicaciones": 3,
-   "reapariciones": 4
+   "reapariciones": 4,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Bienestar y Sostenibilidad",
@@ -3936,7 +3972,8 @@
    "id": "empresa no revelada|coordinador de bienestar y sostenibilidad|bogota alrededores#anon:4500001-5500000-2026-10-21",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -3956,7 +3993,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-22",
    "republicaciones": 0,
@@ -3999,7 +4036,8 @@
    "id": "empresa no revelada|coordinador de ciencias naturales|bogota#anon:6000001-8000000-2026-11-03",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4019,7 +4057,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-03",
    "republicaciones": 0,
@@ -4062,7 +4100,8 @@
    "id": "empresa no revelada|coordinador de proyectos|bogota#anon:8000001-10000000-2026-11-12",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4082,7 +4121,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 0,
@@ -4125,7 +4164,8 @@
    "id": "empresa no revelada|coordinador de proyectos|bogota#anon:4000001-4500000-2026-10-14",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4145,7 +4185,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-18",
    "republicaciones": 0,
@@ -4188,7 +4228,8 @@
    "id": "empresa no revelada|coordinador de transformacion|bogota alrededores#anon:3500001-4000000-2026-10-22",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4208,7 +4249,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-22",
    "republicaciones": 0,
@@ -4249,7 +4290,8 @@
    "id": "empresa no revelada|coordinador de mesa de ayuda y soporte en sitio|bogota alrededores#anon:4500001-5500000-2026-11-12",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4269,7 +4311,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 0,
@@ -4327,11 +4369,14 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-18",
    "republicaciones": 0,
-   "reapariciones": 9
+   "reapariciones": 9,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Proyectos",
@@ -4370,7 +4415,8 @@
    "id": "empresa no revelada|coordinador de proyectos|bogota#anon:4500001-5500000-2026-10-21",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4390,7 +4436,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-18",
    "republicaciones": 0,
@@ -4448,11 +4494,14 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-20",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Ingeniero Administrador Base de Datos - Presencial",
@@ -4489,7 +4538,8 @@
    "id": "empresa no revelada|ingeniero administrador base de datos|bogota#anon:4000001-4500000-2026-11-30",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4504,7 +4554,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-01",
    "republicaciones": 0,
@@ -4559,13 +4609,13 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -4615,11 +4665,14 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-13",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "PROFESIONAL GESTIÓN SISTEMAS DE INFORMACIÓN Y ANALITICA - BOGOTÁ",
@@ -4656,7 +4709,8 @@
    "id": "empresa no revelada|profesional gestion sistemas de informacion y analitica|bogota#anon:4500001-5500000-2026-12-03",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4671,7 +4725,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-04",
    "republicaciones": 0,
@@ -4714,7 +4768,8 @@
    "id": "empresa no revelada|profesional de infraestructura ti windows server y linux|bogota#anon:3500001-4000000-2026-10-14",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4729,7 +4784,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-17",
    "republicaciones": 0,
@@ -4772,7 +4827,8 @@
    "id": "empresa no revelada|coordinador de cumplimiento|bogota#anon:5500001-6000000-2026-11-03",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4792,7 +4848,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-08",
    "republicaciones": 0,
@@ -4835,7 +4891,8 @@
    "id": "empresa no revelada|coordinador de laboratorio|bogota#anon:4000001-4500000-2026-11-10",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -4855,7 +4912,7 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-20",
    "republicaciones": 0,
@@ -4915,68 +4972,13 @@
     }
    ],
    "puntaje": 24,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-26",
    "republicaciones": 0,
-   "reapariciones": 3
-  },
-  {
-   "cargo": "Administrador de Actualización de Equipos TI",
-   "empresa": "SELCOMP INGENIERÍA SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": null,
-   "publicado": "2026-12-07",
-   "vigente_hasta": "2027-02-05",
-   "contrato": "PER_DIEM",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/administrador-de-actualizacion-de-equipos-ti-1886807560",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
-   "modalidad_por_confirmar": false,
-   "id": "selcomp ingenieria|administrador de actualizacion de equipos ti|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "itil, active directory"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 1 día(s)"
-    }
-   ],
-   "puntaje": 22,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
-   "republicaciones": 0,
-   "reapariciones": 0,
+   "reapariciones": 3,
    "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
+    "no apareció hoy en la fuente (1 de 3)"
    ]
   },
   {
@@ -5013,7 +5015,7 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "id": "porcicultores apa|coordinador administrativo|antioquia",
    "duplicados_hoy": 1,
@@ -5045,9 +5047,74 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
+   "cargo": "Coordinador Administrativo, Financiero y de Recursos Humanos – Bogotá",
+   "empresa": "Grupo Soluciones Horizonte",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": null,
+   "publicado": "2026-12-11",
+   "vigente_hasta": "2027-02-09",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "6BED3200A0B02A11",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-administrativo-financiero-y-de-recursos-humanos-bogota-en-bogota-dc-E7920254C95672D861373E686DCF3405",
+     "id_fuente": "6BED3200A0B02A11"
+    },
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-administrativo-financiero-y-de-recursos-humanos-bogota-en-bogota-dc-F8F3887D56428BB961373E686DCF3405",
+     "id_fuente": "6BED3200A0B02A11"
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "Presencial",
+   "modalidad_por_confirmar": false,
+   "id": "soluciones horizonte|coordinador administrativo financiero y de recursos humanos|bogota",
+   "duplicados_hoy": 2,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "excel"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 22,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-12",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -5086,7 +5153,8 @@
    "id": "empresa no revelada|coordinador de calidad de software|bogota#anon:8000001-10000000-2026-12-10",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -5106,8 +5174,8 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -5166,11 +5234,14 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-04",
    "republicaciones": 0,
-   "reapariciones": 4
+   "reapariciones": 4,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Soporte en sitio con Certificación Intermedia ITIL V.4",
@@ -5226,11 +5297,14 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-09-26",
    "republicaciones": 1,
-   "reapariciones": 3
+   "reapariciones": 3,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Infraestructura",
@@ -5284,11 +5358,14 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-19",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Planeación y Control Operativo",
@@ -5323,7 +5400,8 @@
    "id": "empresa no revelada|coordinador de planeacion y control operativo|bogota#anon:0-0-2026-12-10",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -5348,8 +5426,8 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -5409,14 +5487,76 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
+  },
+  {
+   "cargo": "Coordinadora Administrativa",
+   "empresa": "MAZ MANUELA ALVAREZ",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": null,
+   "publicado": "2026-11-27",
+   "vigente_hasta": "2027-02-08",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "9B0889A6D5D160AA",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-administrativa-en-bogota-dc-74E29A1F7614C61661373E686DCF3405",
+     "id_fuente": "9B0889A6D5D160AA"
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "maz manuela alvarez|coordinadora administrativa|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "excel"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 2 día(s)"
+    }
+   ],
+   "puntaje": 22,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-11-28",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "reaparecida": true
   },
   {
    "cargo": "Director(a) de Proyectos y Operaciones de Servicios TI - Bogotá",
@@ -5451,7 +5591,8 @@
    "id": "empresa no revelada|director de proyectos y operaciones de servicios ti|bogota#anon:0-0-2026-12-10",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -5471,8 +5612,8 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -5522,7 +5663,7 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 2 día(s)"
+     "nota": "hace 3 día(s)"
     }
    ],
    "puntaje": 22,
@@ -5586,11 +5727,14 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-04",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Gerente de Proyectos TI - PMP / ITIL",
@@ -5641,11 +5785,14 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Ingeniero de Infraestructura TI - VMware",
@@ -5683,7 +5830,7 @@
    "duplicados_hoy": 1,
    "marcas": [
     "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "desglose": [
     {
@@ -5698,7 +5845,7 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
@@ -5753,9 +5900,68 @@
     }
    ],
    "puntaje": 22,
+   "ausencias": 1,
+   "nueva": false,
+   "visto_desde": "2026-12-11",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
+  },
+  {
+   "cargo": "Profesor Tecnología Bilingüe Zipaquirá",
+   "empresa": "Innova Schools",
+   "empresa_anonima": false,
+   "ciudad": "Cundinamarca",
+   "salario": null,
+   "publicado": "2026-12-11",
+   "vigente_hasta": "2027-02-09",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "222BE68E5D6C588D",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesor-tecnologia-bilingue-zipaquira-en-zipaquira-423A1195C877D72C61373E686DCF3405",
+     "id_fuente": "222BE68E5D6C588D"
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "innova schools|profesor tecnologia zipaquira|bogota alrededores",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "steam"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 22,
    "ausencias": 0,
    "nueva": true,
-   "visto_desde": "2026-12-11",
+   "visto_desde": "2026-12-12",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -5813,12 +6019,14 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-16",
    "republicaciones": 0,
    "reapariciones": 6,
-   "reaparecida": true
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "coordinador de proyectos",
@@ -5853,7 +6061,8 @@
    "id": "empresa no revelada|coordinador de proyectos|bogota#anon:0-0-2026-12-10",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -5878,8 +6087,8 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -5916,7 +6125,8 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "ciudad sin publicar",
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "id": "empresa no revelada|coordinador de proyectos pmo|#anon:0-0-2026-11-06",
    "duplicados_hoy": 1,
@@ -5948,7 +6158,7 @@
     }
    ],
    "puntaje": 17,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-06",
    "republicaciones": 0,
@@ -5987,7 +6197,7 @@
    "marcas": [
     "ciudad sin publicar",
     "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "id": "empresa no revelada|coordinador de proyectos tecnologicos pmo|#anon:0-0-2026-10-19",
    "duplicados_hoy": 1,
@@ -6019,7 +6229,7 @@
     }
    ],
    "puntaje": 17,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-03",
    "republicaciones": 0,
@@ -6057,7 +6267,8 @@
    "id": "empresa no revelada|coordinador de soporte de microinformatica|bogota#anon:0-0-2026-12-07",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -6077,68 +6288,7 @@
     }
    ],
    "puntaje": 15,
-   "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Kundenorientierter 1st-Level-Support & Anwendertrainer (m/w/d) für unsere Juwelier-Software",
-   "empresa": "SelectLine Group",
-   "empresa_anonima": false,
-   "ciudad": "Oberhausen",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/selectline-group/kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378",
-     "id_fuente": "kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "remote",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "selectline|kundenorientierter 1st level support anwendertrainer fur unsere juwelier software|oberhausen",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "remote"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 15,
-   "ausencias": 2,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
@@ -6177,7 +6327,7 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "id": "addepar1|manager software development|edinburgh",
    "duplicados_hoy": 1,
@@ -6199,253 +6349,9 @@
     }
    ],
    "puntaje": 15,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
-   "empresa": "caronsale",
-   "empresa_anonima": false,
-   "ciudad": "Stuttgart",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "sales-manager-automotive-software-alpha-online-stuttgart-496070",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-stuttgart-496070",
-     "id_fuente": "sales-manager-automotive-software-alpha-online-stuttgart-496070"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Homeoffice",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "caronsale|sales manager automotive software alpha online|stuttgart",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "Homeoffice"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
-   "empresa": "caronsale",
-   "empresa_anonima": false,
-   "ciudad": "Munich",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "sales-manager-automotive-software-alpha-online-munich-316591",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-munich-316591",
-     "id_fuente": "sales-manager-automotive-software-alpha-online-munich-316591"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Homeoffice",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "caronsale|sales manager automotive software alpha online|munich",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "Homeoffice"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
-   "empresa": "caronsale",
-   "empresa_anonima": false,
-   "ciudad": "Frankfurt am Main",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192",
-     "id_fuente": "sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Homeoffice",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "caronsale|sales manager automotive software alpha online|frankfurt am main",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "Homeoffice"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
-   "empresa": "caronsale",
-   "empresa_anonima": false,
-   "ciudad": "Köln",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "sales-manager-automotive-software-alpha-online-koln-210305",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-koln-210305",
-     "id_fuente": "sales-manager-automotive-software-alpha-online-koln-210305"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Homeoffice",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "caronsale|sales manager automotive software alpha online|koln",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "Homeoffice"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -6501,75 +6407,14 @@
     }
    ],
    "puntaje": 15,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-15",
    "republicaciones": 10,
    "reapariciones": 10,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
-   ]
-  },
-  {
-   "cargo": "Spezialist IT Service & Software-Paketierung (m/w/d)",
-   "empresa": "Mandl. Executives & Experts",
-   "empresa_anonima": false,
-   "ciudad": "Munich",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "spezialist-it-service-software-paketierung-munich-323991",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/mandl-executives-experts/spezialist-it-service-software-paketierung-munich-323991",
-     "id_fuente": "spezialist-it-service-software-paketierung-munich-323991"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "remote",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
     "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "mandl executives experts|spezialist it service software paketierung|munich",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "remote"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-08",
-   "republicaciones": 0,
-   "reapariciones": 0
+   ]
   },
   {
    "cargo": "Coordinador SAP Basis",
@@ -6606,7 +6451,8 @@
    "id": "empresa no revelada|coordinador sap basis|bogota#anon:18000001-21000000-2026-11-24",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -6631,7 +6477,7 @@
     }
    ],
    "puntaje": 14,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-24",
    "republicaciones": 0,
@@ -6674,7 +6520,8 @@
    "id": "empresa no revelada|coordinador mesa de ayuda|bogota#anon:4500001-5500000-2026-10-16",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -6699,7 +6546,7 @@
     }
    ],
    "puntaje": 14,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-11",
    "republicaciones": 0,
@@ -6762,11 +6609,14 @@
     }
    ],
    "puntaje": 14,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-10",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "DOCENTE TECNOLOGIA BILINGUE mosquera",
@@ -6822,11 +6672,14 @@
     }
    ],
    "puntaje": 14,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-09-01",
    "republicaciones": 1,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Administrador base de datos",
@@ -6861,7 +6714,8 @@
    "id": "empresa no revelada|administrador base de datos|bogota#anon:0-0-2026-12-01",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -6876,7 +6730,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
@@ -6915,7 +6769,8 @@
    "id": "empresa no revelada|administrador base de datos sr|bogota#anon:0-0-2026-12-02",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -6930,7 +6785,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
@@ -6969,7 +6824,8 @@
    "id": "empresa no revelada|coordinador biomedico|bogota#anon:0-0-2026-11-23",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -6989,7 +6845,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-23",
    "republicaciones": 0,
@@ -7028,7 +6884,8 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "ciudad sin publicar",
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "id": "empresa no revelada|coordinador de transformacion digital|#anon:0-0-2026-11-05",
    "duplicados_hoy": 1,
@@ -7050,70 +6907,11 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-05",
    "republicaciones": 0,
    "reapariciones": 0
-  },
-  {
-   "cargo": "COORDINADOR MÉDICO SERVICIOS AMBULATORIOS",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
-   "salario": null,
-   "publicado": "2026-11-26",
-   "vigente_hasta": "2027-01-25",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-medico-servicios-ambulatorios-1886803485",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "Presencial",
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|coordinador medico servicios ambulatorios|bogota#anon:0-0-2026-11-26",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "programacion"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 12,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-05",
-   "republicaciones": 0,
-   "reapariciones": 1
   },
   {
    "cargo": "Coordinador (a) Administrativo y Financiero",
@@ -7164,13 +6962,13 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
    "reapariciones": 3,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -7223,11 +7021,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador / Director de Obra",
@@ -7279,11 +7080,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-14",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador Inhouse de Seguridad Privada",
@@ -7335,11 +7139,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-16",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador Noc",
@@ -7374,7 +7181,8 @@
    "id": "empresa no revelada|coordinador noc|bogota#anon:0-0-2026-11-25",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -7394,7 +7202,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-25",
    "republicaciones": 0,
@@ -7433,7 +7241,8 @@
    "id": "empresa no revelada|coordinador operativo carga internacional|bogota#anon:0-0-2026-11-13",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -7453,7 +7262,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-19",
    "republicaciones": 0,
@@ -7491,7 +7300,8 @@
    "id": "empresa no revelada|coordinador soc|bogota#anon:0-0-2026-11-20",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -7511,8 +7321,8 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
-   "nueva": true,
+   "ausencias": 1,
+   "nueva": false,
    "visto_desde": "2026-12-11",
    "republicaciones": 0,
    "reapariciones": 0
@@ -7566,11 +7376,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-11",
    "republicaciones": 0,
-   "reapariciones": 2
+   "reapariciones": 2,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Mesa de Ayuda",
@@ -7605,7 +7418,8 @@
    "id": "empresa no revelada|coordinador de mesa de ayuda|bogota#anon:0-0-2026-11-12",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -7625,7 +7439,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 0,
@@ -7681,74 +7495,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-23",
    "republicaciones": 0,
    "reapariciones": 5,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
-   ]
-  },
-  {
-   "cargo": "Coordinador de sede Bogota",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
-   "salario": null,
-   "publicado": "2026-11-10",
-   "vigente_hasta": "2027-01-09",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-sede-bogota-1886792338",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|coordinador de sede|bogota#anon:0-0-2026-11-10",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida",
     "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "manejo de personal"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 12,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-24",
-   "republicaciones": 0,
-   "reapariciones": 1
+   ]
   },
   {
    "cargo": "Coordinador de servicio y gestión de proyectos",
@@ -7785,7 +7539,8 @@
    "id": "empresa no revelada|coordinador de servicio y gestion de proyectos|bogota#anon:6000001-8000000-2026-10-16",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -7800,7 +7555,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-21",
    "republicaciones": 0,
@@ -7856,11 +7611,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-11",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Contenido y Proyectos Digitales",
@@ -7911,11 +7669,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-04",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Gestión Documental",
@@ -7950,7 +7711,8 @@
    "id": "empresa no revelada|coordinador de gestion documental|bogota#anon:0-0-2026-11-11",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -7970,7 +7732,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 0,
@@ -8010,7 +7772,7 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "id": "saitemp|coordinador de proyectos turisticos|antioquia",
    "duplicados_hoy": 1,
@@ -8037,7 +7799,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-24",
    "republicaciones": 1,
@@ -8093,11 +7855,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "DOCENTE BILINGUE TECNOLOGÍA Y MATEMÁTICAS",
@@ -8143,11 +7908,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-27",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Director de Sistemas y Tecnología (IT) - soporte técnico o ERP (ideal SAP B1)",
@@ -8193,11 +7961,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-13",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Docente en Tecnología e Informática Bilingüe Nivel B1",
@@ -8244,11 +8015,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-09-01",
    "republicaciones": 1,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Especialista en Infraestructura TI",
@@ -8294,11 +8068,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-06",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Gerente de Proyectos de Infraestructura Tecnológica y Telecomunicaciones",
@@ -8333,7 +8110,8 @@
    "id": "empresa no revelada|gerente de proyectos de infraestructura tecnologica y telecomunicaciones|bogota#anon:0-0-2026-10-14",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -8348,7 +8126,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-15",
    "republicaciones": 0,
@@ -8398,11 +8176,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Ingeniero de Sistemas",
@@ -8449,13 +8230,13 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-05",
    "republicaciones": 0,
    "reapariciones": 4,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -8503,11 +8284,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Líder de Proyectos de Datos y Analítica - BBVA SEGUROS",
@@ -8559,11 +8343,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-14",
    "republicaciones": 0,
-   "reapariciones": 4
+   "reapariciones": 4,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Oficial de Tecnología",
@@ -8599,7 +8386,7 @@
    "duplicados_hoy": 1,
    "marcas": [
     "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "desglose": [
     {
@@ -8614,7 +8401,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-24",
    "republicaciones": 0,
@@ -8665,14 +8452,12 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 2,
+   "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-11-09",
    "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
+   "reapariciones": 1,
+   "reaparecida": true
   },
   {
    "cargo": "Profesor Tecnologia - Jornada Complementaria - TABIO",
@@ -8718,11 +8503,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "SPEI Software Lead _ Openbank México",
@@ -8813,7 +8601,8 @@
    "id": "empresa no revelada|tecnico coordinador auditores de servicio|bogota#anon:0-0-2026-11-09",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -8833,7 +8622,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-09",
    "republicaciones": 0,
@@ -8872,7 +8661,8 @@
    "id": "empresa no revelada|coordinador de operaciones|bogota#anon:0-0-2026-11-25",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -8892,7 +8682,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
@@ -8931,7 +8721,8 @@
    "id": "empresa no revelada|coordinador de operaciones|bogota#anon:0-0-2026-11-24",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -8951,7 +8742,7 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
@@ -9006,13 +8797,13 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-15",
    "republicaciones": 0,
    "reapariciones": 7,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -9065,11 +8856,14 @@
     }
    ],
    "puntaje": 12,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-01",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "COORDINADOR DE INFRAESTRUCTURA Y MANTENIMIENTO/DISTRITOALAMODA- 360511-39",
@@ -9120,9 +8914,75 @@
     }
    ],
    "puntaje": 10,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-14",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
+  },
+  {
+   "cargo": "Docente de Tecnología e Informática",
+   "empresa": "Comunidad de Hermanos Maristas de la enseñanza",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 3503000.0,
+    "max": 3503000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-10-22",
+   "vigente_hasta": "2027-02-09",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "48E0339956C916C6",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-docente-de-tecnologia-e-informatica-en-bogota-dc-311F02505B468DB261373E686DCF3405",
+     "id_fuente": "48E0339956C916C6"
+    },
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-docente-en-tecnologia-e-informatica-bilingue-nivel-b1-en-bogota-dc-C2A342BEB118CE5D61373E686DCF3405",
+     "id_fuente": "48E0339956C916C6"
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "comunidad de hermanos maristas de la ensenanza|docente de tecnologia e informatica|bogota",
+   "duplicados_hoy": 1,
+   "titulos_alternos": [
+    "Docente en Tecnología e Informática Bilingüe Nivel B1"
+   ],
+   "desglose": [
+    {
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Docente de Tecnología e Informática"
+    },
+    {
+     "concepto": "salario publicado por debajo de $4.000.000",
+     "puntos": -15,
+     "nota": "3.503.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": 10,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-12",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -9185,11 +9045,14 @@
     }
    ],
    "puntaje": 7,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador(a) de Procesos y Proyectos - Coordinador(a) de Proyectos",
@@ -9250,11 +9113,14 @@
     }
    ],
    "puntaje": 7,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Docente Tecnologia Bilingue",
@@ -9345,7 +9211,8 @@
    "id": "empresa no revelada|gerente senior de tecnologia sistemas e integraciones|bogota#anon:0-0-2026-11-18",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9365,7 +9232,7 @@
     }
    ],
    "puntaje": 2,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-20",
    "republicaciones": 0,
@@ -9403,7 +9270,8 @@
    "modalidad_literal": null,
    "modalidad_por_confirmar": false,
    "marcas": [
-    "ciudad sin publicar"
+    "ciudad sin publicar",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "id": "axa colpatria|administrador de ambientes ti|",
    "duplicados_hoy": 1,
@@ -9415,7 +9283,7 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-25",
    "republicaciones": 0,
@@ -9454,7 +9322,8 @@
    "id": "empresa no revelada|coordinador de proyecto infraestructura tecnologica|bogota#anon:0-0-2026-10-21",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9469,7 +9338,7 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-22",
    "republicaciones": 0,
@@ -9508,7 +9377,8 @@
    "id": "empresa no revelada|coordinador mesa de ayuda|bogota#anon:0-0-2026-12-02",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9523,7 +9393,7 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
@@ -9562,7 +9432,8 @@
    "id": "empresa no revelada|coordinador dealers tecnologia|bogota#anon:0-0-2026-12-07",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9577,7 +9448,7 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
@@ -9623,11 +9494,14 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Especialista de Sistemas Integrados de Gestión",
@@ -9662,7 +9536,8 @@
    "id": "empresa no revelada|especialista de sistemas integrados de gestion|bogota#anon:0-0-2026-10-29",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9672,7 +9547,7 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-29",
    "republicaciones": 0,
@@ -9710,7 +9585,8 @@
    "id": "empresa no revelada|ingenerio de ti en odoo|bogota#anon:0-0-2026-11-26",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9720,7 +9596,7 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-27",
    "republicaciones": 0,
@@ -9759,7 +9635,8 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "ciudad sin publicar",
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "id": "empresa no revelada|profesor hora catedra maestria en educacion stem|#anon:0-0-2026-10-26",
    "duplicados_hoy": 1,
@@ -9771,7 +9648,7 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-27",
    "republicaciones": 0,
@@ -9863,7 +9740,8 @@
    "id": "empresa no revelada|coordinador de laboratorio de mantenimiento ingeniero biomedico|bogota#anon:3000001-3500000-2026-10-25",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9883,7 +9761,7 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-26",
    "republicaciones": 0,
@@ -9926,7 +9804,8 @@
    "id": "empresa no revelada|coordinador control de inventarios|bogota#anon:3000001-3500000-2026-11-25",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -9946,74 +9825,11 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
    "reapariciones": 0
-  },
-  {
-   "cargo": "Coordinador de Gestión Documental",
-   "empresa": "FRISSON TECHNOLOGIES SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 3000001.0,
-    "max": 3500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-11-05",
-   "vigente_hasta": "2026-12-10",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-gestion-documental-1886697092",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "frisson technologies|coordinador de gestion documental|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "gestion documental"
-    },
-    {
-     "concepto": "salario publicado por debajo de $4.000.000",
-     "puntos": -15,
-     "nota": "3.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -3,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-05",
-   "republicaciones": 0,
-   "reapariciones": 2,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
   },
   {
    "cargo": "Coordinador de Servicio al Cliente",
@@ -10067,45 +9883,50 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
-   "cargo": "Coordinador del área informática y tecnología puente aranda",
-   "empresa": "Productividad Empresarial SAS",
+   "cargo": "Coordinador(a) de proyecto – profesional ii - Bogotá",
+   "empresa": "OUTSOURCING SU VINCULO S.A.S.",
    "empresa_anonima": false,
    "ciudad": "Bogotá, D.C.",
    "salario": {
-    "min": 3700000.0,
-    "max": 3700000.0,
+    "min": 3000000.0,
+    "max": 3000000.0,
     "moneda": "COP",
     "periodo": "MONTH"
    },
-   "publicado": "2026-09-24",
-   "vigente_hasta": "2027-01-22",
+   "publicado": "2026-10-01",
+   "vigente_hasta": "2027-01-29",
    "contrato": "FULL_TIME",
    "agencia": null,
    "direccion": null,
    "lat": null,
    "lon": null,
-   "id_fuente": "159A8948D2C691D1",
+   "id_fuente": "FCFA0F1634651A50",
    "pais": null,
    "fuentes": [
     {
      "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-del-area-informatica-y-tecnologia-puente-aranda-en-bogota-dc-C8CD37B815A3AF9F61373E686DCF3405",
-     "id_fuente": "159A8948D2C691D1"
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-de-proyecto-profesional-ii-bogota-en-bogota-dc-67F573F47D68022661373E686DCF3405",
+     "id_fuente": "FCFA0F1634651A50"
     }
    ],
-   "inc": [],
+   "inc": [
+    "modalidad"
+   ],
    "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "Presencial",
+   "modalidad": null,
+   "modalidad_literal": null,
    "modalidad_por_confirmar": false,
-   "id": "productividad empresarial|coordinador del area informatica y tecnologia puente aranda|bogota",
+   "id": "outsourcing su vinculo|coordinador de proyecto profesional ii|bogota",
    "duplicados_hoy": 1,
    "desglose": [
     {
@@ -10116,23 +9937,21 @@
     {
      "concepto": "el cuerpo menciona la técnica del oficio",
      "puntos": 12,
-     "nota": "seguridad informatica"
+     "nota": "gestion de proyectos, cronograma, manejo de personal, excel"
     },
     {
      "concepto": "salario publicado por debajo de $4.000.000",
      "puntos": -15,
-     "nota": "3.700.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+     "nota": "3.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
     }
    ],
    "puntaje": -3,
-   "ausencias": 2,
+   "ausencias": 0,
    "nueva": false,
-   "visto_desde": "2026-09-25",
+   "visto_desde": "2026-10-01",
    "republicaciones": 1,
    "reapariciones": 9,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
+   "reaparecida": true
   },
   {
    "cargo": "Docente Base de Datos - Especialización",
@@ -10183,11 +10002,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-03",
    "republicaciones": 0,
-   "reapariciones": 6
+   "reapariciones": 6,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Ingeniero de Sistemas / Medio Tiempo - Bogotá",
@@ -10238,14 +10060,68 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 2,
+   "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-11-07",
    "republicaciones": 0,
+   "reapariciones": 4,
+   "reaparecida": true
+  },
+  {
+   "cargo": "Ingeniero de Sistemas / Postventa",
+   "empresa": "E-dea Networks S.A.S",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 3500000.0,
+    "max": 3500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-11-17",
+   "vigente_hasta": "2027-01-16",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "1FDF352CA8B4E491",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-sistemas-postventa-en-bogota-dc-3342B89ED015974D61373E686DCF3405",
+     "id_fuente": "1FDF352CA8B4E491"
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "e dea networks|ingeniero de sistemas postventa|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "itil, gestion de proyectos"
+    },
+    {
+     "concepto": "salario publicado por debajo de $4.000.000",
+     "puntos": -15,
+     "nota": "3.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -3,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-11-17",
+   "republicaciones": 0,
    "reapariciones": 3,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
+   "reaparecida": true
   },
   {
    "cargo": "Líder de procesos productivos Bogotá",
@@ -10301,11 +10177,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-25",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "docente informática Tocancipá",
@@ -10356,11 +10235,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-27",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Recursos Humanos – Bogotá - Tecnología",
@@ -10414,14 +10296,69 @@
     }
    ],
    "puntaje": -5,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
+  },
+  {
+   "cargo": "Docente - Ciencias y Tecnología",
+   "empresa": "Liceo Matovelle",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 3000000.0,
+    "max": 3000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-11",
+   "vigente_hasta": "2027-02-09",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "EE16BE798328DBE3",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-docente-ciencias-y-tecnologia-en-bogota-dc-401114EC5D9483C961373E686DCF3405",
+     "id_fuente": "EE16BE798328DBE3"
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "liceo matovelle|docente ciencias y tecnologia|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "salario publicado por debajo de $4.000.000",
+     "puntos": -15,
+     "nota": "3.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": -5,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-12",
+   "republicaciones": 0,
+   "reapariciones": 0
   },
   {
    "cargo": "ingeniero de sistemas",
@@ -10472,13 +10409,13 @@
     }
    ],
    "puntaje": -5,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -10526,11 +10463,14 @@
     }
    ],
    "puntaje": -10,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Docente Tecnologia Bogota Media Jornada (24 horas semanales) JEC Colsubsidio",
@@ -10576,63 +10516,13 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
-   "cargo": "Ingeniero de proyectos - Instalaciones de sistemas solares fotovoltaicos",
-   "empresa": "SUNCOLOMBIA SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 3600000.0,
-    "max": 3600000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-11-25",
-   "vigente_hasta": "2027-01-24",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "479F25ACFAA8DE48",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-proyectos-instalaciones-de-sistemas-solares-fotovoltaicos-en-bogota-dc-2373271BD2D3CBF761373E686DCF3405",
-     "id_fuente": "479F25ACFAA8DE48"
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "suncolombia|ingeniero de proyectos instalaciones de sistemas solares fotovoltaicos|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "salario publicado por debajo de $4.000.000",
-     "puntos": -15,
-     "nota": "3.600.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-26",
-   "republicaciones": 0,
-   "reapariciones": 1,
+   "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
+    "no apareció hoy en la fuente (1 de 3)"
    ]
   },
   {
@@ -10682,14 +10572,1011 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-29",
    "republicaciones": 1,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   }
  ],
  "caidas": [
+  {
+   "cargo": "Coordinador Administrativo y de Talento Humano",
+   "empresa": "Adecco Colombia S.A.",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 5000000.0,
+    "max": 5000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-07",
+   "vigente_hasta": "2027-02-05",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "F9FF1FBA81D6FD54",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-administrativo-y-de-talento-humano-en-bogota-dc-039B6B8DC078D8AB61373E686DCF3405",
+     "id_fuente": "F9FF1FBA81D6FD54"
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "adecco|coordinador administrativo y de talento humano|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "excel"
+    },
+    {
+     "concepto": "salario publicado igual o sobre $4.000.000",
+     "puntos": 12,
+     "nota": "5.000.000 COP"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 34,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "Coordinador de servicios staffing y outsourcing",
+   "empresa": "Cinte Colombia SAS",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 5500001.0,
+    "max": 6000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-09-24",
+   "vigente_hasta": "2027-02-05",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-servicios-staffing-y-outsourcing-1886807686",
+     "id_fuente": null
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "híbrido",
+   "modalidad_literal": "Hibrido",
+   "modalidad_por_confirmar": false,
+   "id": "cinte|coordinador de servicios staffing y outsourcing|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "itil"
+    },
+    {
+     "concepto": "salario publicado igual o sobre $4.000.000",
+     "puntos": 12,
+     "nota": "6.000.000 COP"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 34,
+   "nueva": false,
+   "visto_desde": "2026-10-13",
+   "republicaciones": 1,
+   "reapariciones": 2,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 60
+  },
+  {
+   "cargo": "Lider escuela ingeniera de sistemas",
+   "empresa": "CUN",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 4000001.0,
+    "max": 4500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-10-29",
+   "vigente_hasta": "2027-01-01",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/lider-escuela-ingeniera-de-sistemas-1886787012",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "cun|lider escuela ingeniera de sistemas|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "gestion de proyectos"
+    },
+    {
+     "concepto": "salario publicado igual o sobre $4.000.000",
+     "puntos": 12,
+     "nota": "4.500.000 COP"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 34,
+   "nueva": false,
+   "visto_desde": "2026-10-29",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 44
+  },
+  {
+   "cargo": "Coordinador De Proyectos Corporativos. - Bogotá",
+   "empresa": "COMPAÑIA COLOMBIANA DE SERVICIOS DE VALOR AGREGADO Y TELEMATICOS COLVATEL S.A.",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 4762000.0,
+    "max": 4762000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-11-12",
+   "vigente_hasta": "2027-01-11",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "F07A1CA8F3CB9F05",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-de-proyectos-corporativos-bogota-en-bogota-dc-42977DE23DF8C0EC61373E686DCF3405",
+     "id_fuente": "F07A1CA8F3CB9F05"
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "colombiana de servicios de valor agregado y telematicos colvatel|coordinador de proyectos corporativos|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "gestion de proyectos, gestion documental"
+    },
+    {
+     "concepto": "salario publicado igual o sobre $4.000.000",
+     "puntos": 12,
+     "nota": "4.762.000 COP"
+    }
+   ],
+   "puntaje": 24,
+   "nueva": false,
+   "visto_desde": "2026-11-13",
+   "republicaciones": 0,
+   "reapariciones": 3,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 29
+  },
+  {
+   "cargo": "Administrador de Actualización de Equipos TI",
+   "empresa": "SELCOMP INGENIERÍA SAS",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": null,
+   "publicado": "2026-12-07",
+   "vigente_hasta": "2027-02-05",
+   "contrato": "PER_DIEM",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/administrador-de-actualizacion-de-equipos-ti-1886807560",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "selcomp ingenieria|administrador de actualizacion de equipos ti|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "itil, active directory"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 22,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "Kundenorientierter 1st-Level-Support & Anwendertrainer (m/w/d) für unsere Juwelier-Software",
+   "empresa": "SelectLine Group",
+   "empresa_anonima": false,
+   "ciudad": "Oberhausen",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/selectline-group/kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378",
+     "id_fuente": "kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378"
+    }
+   ],
+   "inc": [
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "remote",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "remoto fuera de Colombia, contratación por confirmar",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "selectline|kundenorientierter 1st level support anwendertrainer fur unsere juwelier software|oberhausen",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "remoto confirmado en el cuerpo del aviso",
+     "puntos": 15,
+     "nota": "remote"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 15,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
+   "empresa": "caronsale",
+   "empresa_anonima": false,
+   "ciudad": "Stuttgart",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "sales-manager-automotive-software-alpha-online-stuttgart-496070",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-stuttgart-496070",
+     "id_fuente": "sales-manager-automotive-software-alpha-online-stuttgart-496070"
+    }
+   ],
+   "inc": [
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Homeoffice",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "remoto fuera de Colombia, contratación por confirmar",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "caronsale|sales manager automotive software alpha online|stuttgart",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "remoto confirmado en el cuerpo del aviso",
+     "puntos": 15,
+     "nota": "Homeoffice"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 15,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
+   "empresa": "caronsale",
+   "empresa_anonima": false,
+   "ciudad": "Munich",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "sales-manager-automotive-software-alpha-online-munich-316591",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-munich-316591",
+     "id_fuente": "sales-manager-automotive-software-alpha-online-munich-316591"
+    }
+   ],
+   "inc": [
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Homeoffice",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "remoto fuera de Colombia, contratación por confirmar",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "caronsale|sales manager automotive software alpha online|munich",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "remoto confirmado en el cuerpo del aviso",
+     "puntos": 15,
+     "nota": "Homeoffice"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 15,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
+   "empresa": "caronsale",
+   "empresa_anonima": false,
+   "ciudad": "Frankfurt am Main",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192",
+     "id_fuente": "sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192"
+    }
+   ],
+   "inc": [
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Homeoffice",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "remoto fuera de Colombia, contratación por confirmar",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "caronsale|sales manager automotive software alpha online|frankfurt am main",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "remoto confirmado en el cuerpo del aviso",
+     "puntos": 15,
+     "nota": "Homeoffice"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 15,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "Sales Manager Automotive Software - Alpha Online (m/w/d)",
+   "empresa": "caronsale",
+   "empresa_anonima": false,
+   "ciudad": "Köln",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "sales-manager-automotive-software-alpha-online-koln-210305",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-koln-210305",
+     "id_fuente": "sales-manager-automotive-software-alpha-online-koln-210305"
+    }
+   ],
+   "inc": [
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Homeoffice",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "remoto fuera de Colombia, contratación por confirmar",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "caronsale|sales manager automotive software alpha online|koln",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "remoto confirmado en el cuerpo del aviso",
+     "puntos": 15,
+     "nota": "Homeoffice"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 15,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "Spezialist IT Service & Software-Paketierung (m/w/d)",
+   "empresa": "Mandl. Executives & Experts",
+   "empresa_anonima": false,
+   "ciudad": "Munich",
+   "salario": null,
+   "publicado": null,
+   "vigente_hasta": null,
+   "contrato": null,
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "spezialist-it-service-software-paketierung-munich-323991",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/mandl-executives-experts/spezialist-it-service-software-paketierung-munich-323991",
+     "id_fuente": "spezialist-it-service-software-paketierung-munich-323991"
+    }
+   ],
+   "inc": [
+    "salario",
+    "publicado",
+    "contrato"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "remote",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "remoto fuera de Colombia, contratación por confirmar",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "mandl executives experts|spezialist it service software paketierung|munich",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "remoto confirmado en el cuerpo del aviso",
+     "puntos": 15,
+     "nota": "remote"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "fecha de publicación",
+     "puntos": 0,
+     "nota": "sin fecha publicada: no suma ni resta"
+    }
+   ],
+   "puntaje": 15,
+   "nueva": false,
+   "visto_desde": "2026-12-08",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 4
+  },
+  {
+   "cargo": "COORDINADOR MÉDICO SERVICIOS AMBULATORIOS",
+   "empresa": "CONFIDENTIAL",
+   "empresa_anonima": true,
+   "ciudad": "Bogotá D.C.",
+   "salario": null,
+   "publicado": "2026-11-26",
+   "vigente_hasta": "2027-01-25",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-medico-servicios-ambulatorios-1886803485",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "Presencial",
+   "modalidad_por_confirmar": false,
+   "id": "empresa no revelada|coordinador medico servicios ambulatorios|bogota#anon:0-0-2026-11-26",
+   "duplicados_hoy": 1,
+   "marcas": [
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "programacion"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 12,
+   "nueva": false,
+   "visto_desde": "2026-12-05",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 7
+  },
+  {
+   "cargo": "Coordinador de sede Bogota",
+   "empresa": "CONFIDENTIAL",
+   "empresa_anonima": true,
+   "ciudad": "Bogotá D.C.",
+   "salario": null,
+   "publicado": "2026-11-10",
+   "vigente_hasta": "2027-01-09",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-sede-bogota-1886792338",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "empresa no revelada|coordinador de sede|bogota#anon:0-0-2026-11-10",
+   "duplicados_hoy": 1,
+   "marcas": [
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "manejo de personal"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 12,
+   "nueva": false,
+   "visto_desde": "2026-11-24",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 18
+  },
+  {
+   "cargo": "Coordinador de Gestión Documental",
+   "empresa": "FRISSON TECHNOLOGIES SAS",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 3000001.0,
+    "max": 3500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-11-05",
+   "vigente_hasta": "2026-12-10",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-gestion-documental-1886697092",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "frisson technologies|coordinador de gestion documental|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "gestion documental"
+    },
+    {
+     "concepto": "salario publicado por debajo de $4.000.000",
+     "puntos": -15,
+     "nota": "3.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -3,
+   "nueva": false,
+   "visto_desde": "2026-11-05",
+   "republicaciones": 0,
+   "reapariciones": 2,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 37
+  },
+  {
+   "cargo": "Coordinador del área informática y tecnología puente aranda",
+   "empresa": "Productividad Empresarial SAS",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 3700000.0,
+    "max": 3700000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-09-24",
+   "vigente_hasta": "2027-01-22",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "159A8948D2C691D1",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-del-area-informatica-y-tecnologia-puente-aranda-en-bogota-dc-C8CD37B815A3AF9F61373E686DCF3405",
+     "id_fuente": "159A8948D2C691D1"
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "Presencial",
+   "modalidad_por_confirmar": false,
+   "id": "productividad empresarial|coordinador del area informatica y tecnologia puente aranda|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "seguridad informatica"
+    },
+    {
+     "concepto": "salario publicado por debajo de $4.000.000",
+     "puntos": -15,
+     "nota": "3.700.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -3,
+   "nueva": false,
+   "visto_desde": "2026-09-25",
+   "republicaciones": 1,
+   "reapariciones": 9,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 78
+  },
+  {
+   "cargo": "Ingeniero de proyectos - Instalaciones de sistemas solares fotovoltaicos",
+   "empresa": "SUNCOLOMBIA SAS",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 3600000.0,
+    "max": 3600000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-11-25",
+   "vigente_hasta": "2027-01-24",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "479F25ACFAA8DE48",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-proyectos-instalaciones-de-sistemas-solares-fotovoltaicos-en-bogota-dc-2373271BD2D3CBF761373E686DCF3405",
+     "id_fuente": "479F25ACFAA8DE48"
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "suncolombia|ingeniero de proyectos instalaciones de sistemas solares fotovoltaicos|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "salario publicado por debajo de $4.000.000",
+     "puntos": -15,
+     "nota": "3.600.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -15,
+   "nueva": false,
+   "visto_desde": "2026-11-26",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-12",
+   "dias_publicada": 16
+  },
   {
    "cargo": "Coordinador Técnico de Calidad - Sector Farmacéutico",
    "empresa": "Michael Page",
@@ -11385,65 +12272,6 @@
    "reapariciones": 7,
    "desaparecio": "2026-12-11",
    "dias_publicada": 55
-  },
-  {
-   "cargo": "Ingeniero de Sistemas / Postventa",
-   "empresa": "E-dea Networks S.A.S",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 3500000.0,
-    "max": 3500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-11-17",
-   "vigente_hasta": "2027-01-16",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "1FDF352CA8B4E491",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-sistemas-postventa-en-bogota-dc-3342B89ED015974D61373E686DCF3405",
-     "id_fuente": "1FDF352CA8B4E491"
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "e dea networks|ingeniero de sistemas postventa|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "itil, gestion de proyectos"
-    },
-    {
-     "concepto": "salario publicado por debajo de $4.000.000",
-     "puntos": -15,
-     "nota": "3.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -3,
-   "nueva": false,
-   "visto_desde": "2026-11-17",
-   "republicaciones": 0,
-   "reapariciones": 2,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-12-11",
-   "dias_publicada": 24
   },
   {
    "cargo": "Coordinador de Mesa de Servicios",
@@ -12937,66 +13765,6 @@
    "dias_publicada": 61
   },
   {
-   "cargo": "Coordinador tecnico - Bogota",
-   "empresa": "Cine Colombia S.A.S",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": null,
-   "publicado": "2026-12-04",
-   "vigente_hasta": "2027-02-02",
-   "contrato": "TEMPORARY",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "2762CF768A73C757",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-tecnico-bogota-en-bogota-dc-327DC13A998A69DC61373E686DCF3405",
-     "id_fuente": "2762CF768A73C757"
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "cine|coordinador tecnico|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Coordinador tecnico - Bogota"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 0 día(s)"
-    }
-   ],
-   "puntaje": 35,
-   "nueva": false,
-   "visto_desde": "2026-12-04",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-12-08",
-   "dias_publicada": 4
-  },
-  {
    "cargo": "IT-Consultant mit der Ausrichtung Entwicklung (m/w/d) für ERP-Software",
    "empresa": "BSS Business Solutions for Services Ost GmbH",
    "empresa_anonima": false,
@@ -13569,70 +14337,6 @@
    "reapariciones": 0,
    "desaparecio": "2026-12-08",
    "dias_publicada": 10
-  },
-  {
-   "cargo": "Coordinador(a) de proyecto – profesional ii - Bogotá",
-   "empresa": "OUTSOURCING SU VINCULO S.A.S.",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 3000000.0,
-    "max": 3000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-01",
-   "vigente_hasta": "2027-01-29",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "FCFA0F1634651A50",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-de-proyecto-profesional-ii-bogota-en-bogota-dc-67F573F47D68022661373E686DCF3405",
-     "id_fuente": "FCFA0F1634651A50"
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "outsourcing su vinculo|coordinador de proyecto profesional ii|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "gestion de proyectos, cronograma, manejo de personal, excel"
-    },
-    {
-     "concepto": "salario publicado por debajo de $4.000.000",
-     "puntos": -15,
-     "nota": "3.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -3,
-   "nueva": false,
-   "visto_desde": "2026-10-01",
-   "republicaciones": 1,
-   "reapariciones": 8,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-12-08",
-   "dias_publicada": 68
   },
   {
    "cargo": "Coordinador(a) Especialista/ Tecnologia - Bogotá",
@@ -17976,71 +18680,6 @@
    ],
    "desaparecio": "2026-12-03",
    "dias_publicada": 63
-  },
-  {
-   "cargo": "Coordinadora Administrativa",
-   "empresa": "MAZ MANUELA ALVAREZ",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": null,
-   "publicado": "2026-11-27",
-   "vigente_hasta": "2027-01-26",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "9B0889A6D5D160AA",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-administrativa-en-bogota-dc-74E29A1F7614C61661373E686DCF3405",
-     "id_fuente": "9B0889A6D5D160AA"
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "maz manuela alvarez|coordinadora administrativa|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "excel"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 1 día(s)"
-    }
-   ],
-   "puntaje": 22,
-   "nueva": false,
-   "visto_desde": "2026-11-28",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-12-02",
-   "dias_publicada": 4
   },
   {
    "cargo": "Administrador de Bases de Datos Oracle (Analista / Analista Senior)",
@@ -39900,451 +40539,6 @@
    ],
    "desaparecio": "2026-10-28",
    "dias_publicada": 35
-  },
-  {
-   "cargo": "Software-Entwickler:in .NET / Azure 80-100%",
-   "empresa": "p3b AG",
-   "empresa_anonima": false,
-   "ciudad": "Bern",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "software-entwicklerin-net-azure-80-100-bern-143843",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/p3b-ag/software-entwicklerin-net-azure-80-100-bern-143843",
-     "id_fuente": "software-entwicklerin-net-azure-80-100-bern-143843"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Homeoffice",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "p3b|software entwickler in net azure 80 100|bern",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "Homeoffice"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "sql"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 27,
-   "nueva": false,
-   "visto_desde": "2026-10-23",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "desaparecio": "2026-10-27",
-   "dias_publicada": 4
-  },
-  {
-   "cargo": "Software-Entwickler:in Java 80-100%",
-   "empresa": "p3b AG",
-   "empresa_anonima": false,
-   "ciudad": "Bern",
-   "salario": null,
-   "publicado": null,
-   "vigente_hasta": null,
-   "contrato": null,
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "software-entwicklerin-java-80-100-bern-121462",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/p3b-ag/software-entwicklerin-java-80-100-bern-121462",
-     "id_fuente": "software-entwicklerin-java-80-100-bern-121462"
-    }
-   ],
-   "inc": [
-    "salario",
-    "publicado",
-    "contrato"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Homeoffice",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "remoto fuera de Colombia, contratación por confirmar",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "p3b|software entwickler in java 80 100|bern",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "remoto confirmado en el cuerpo del aviso",
-     "puntos": 15,
-     "nota": "Homeoffice"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "sql"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "fecha de publicación",
-     "puntos": 0,
-     "nota": "sin fecha publicada: no suma ni resta"
-    }
-   ],
-   "puntaje": 27,
-   "nueva": false,
-   "visto_desde": "2026-10-23",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "desaparecio": "2026-10-27",
-   "dias_publicada": 4
-  },
-  {
-   "cargo": "Ingeniero eléctrico coordinador de operaciones - Proyectos CCTV y Telecomunicaciones(Bogotá)",
-   "empresa": "SDT INGENIERIA SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 5700000.0,
-    "max": 5700000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-08",
-   "vigente_hasta": "2026-12-07",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "FC028CB0B242159A",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-electrico-coordinador-de-operaciones-proyectos-cctv-y-telecomunicacionesbogota-en-bogota-dc-483F8F6693247FDA61373E686DCF3405",
-     "id_fuente": "FC028CB0B242159A"
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "sdt ingenieria|ingeniero electrico coordinador de operaciones proyectos cctv y telecomunicaciones|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "gestion de proyectos, coordinacion de equipos, excel"
-    },
-    {
-     "concepto": "salario publicado igual o sobre $4.000.000",
-     "puntos": 12,
-     "nota": "5.700.000 COP"
-    }
-   ],
-   "puntaje": 24,
-   "nueva": false,
-   "visto_desde": "2026-10-09",
-   "republicaciones": 0,
-   "reapariciones": 2,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-10-27",
-   "dias_publicada": 18
-  },
-  {
-   "cargo": "Coordinador técnico de operaciones",
-   "empresa": "CENTRO DE EMPLEO Y TALENTO COLSUBSIDIO",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 2500000.0,
-    "max": 2500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-15",
-   "vigente_hasta": "2026-12-14",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "7AA3FDE1981F3DFE",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-tecnico-de-operaciones-en-bogota-dc-AC738CD4698DFA6F61373E686DCF3405",
-     "id_fuente": "7AA3FDE1981F3DFE"
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "centro de empleo y talento colsubsidio|coordinador tecnico de operaciones|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Coordinador técnico de operaciones"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "programacion, excel"
-    },
-    {
-     "concepto": "salario publicado por debajo de $4.000.000",
-     "puntos": -15,
-     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": 22,
-   "nueva": false,
-   "visto_desde": "2026-10-16",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-10-27",
-   "dias_publicada": 11
-  },
-  {
-   "cargo": "Especialista de Soporte y Experiencia del Cliente",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 2500001.0,
-    "max": 3000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-08-26",
-   "vigente_hasta": "2026-10-25",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-de-soporte-y-experiencia-del-cliente-1886757796",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "híbrido",
-   "modalidad_literal": "Hibrido",
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|especialista de soporte y experiencia del cliente|bogota#anon:2500001-3000000-2026-08-26",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Especialista de Soporte y Experiencia del Cliente"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "mesa de ayuda"
-    },
-    {
-     "concepto": "salario publicado por debajo de $4.000.000",
-     "puntos": -15,
-     "nota": "3.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": 22,
-   "nueva": false,
-   "visto_desde": "2026-09-01",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "desaparecio": "2026-10-27",
-   "dias_publicada": 56
-  },
-  {
-   "cargo": "Administrador de Infraestructura y Sistemas Senior",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
-   "salario": null,
-   "publicado": "2026-08-26",
-   "vigente_hasta": "2026-10-25",
-   "contrato": "PER_DIEM",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/administrador-de-infraestructura-y-sistemas-senior-1886758034",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|administrador de infraestructura y sistemas senior|bogota#anon:0-0-2026-08-26",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desglose": [
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "bases de datos, sql, seguridad de la informacion, active directory"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 12,
-   "nueva": false,
-   "visto_desde": "2026-09-27",
-   "republicaciones": 0,
-   "reapariciones": 6,
-   "desaparecio": "2026-10-27",
-   "dias_publicada": 30
-  },
-  {
-   "cargo": "coordinador de proyectos",
-   "empresa": "AGENCIA DE EMPLEO CAFAM",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 3000001.0,
-    "max": 3500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-08-26",
-   "vigente_hasta": "2026-10-25",
-   "contrato": "PER_DIEM",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-proyectos-1886757737",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "agencia de empleo cafam|coordinador de proyectos|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "manejo de personal"
-    },
-    {
-     "concepto": "salario publicado por debajo de $4.000.000",
-     "puntos": -15,
-     "nota": "3.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -3,
-   "nueva": false,
-   "visto_desde": "2026-09-09",
-   "republicaciones": 0,
-   "reapariciones": 6,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-10-27",
-   "dias_publicada": 48
   }
  ],
  "avisos_pendientes": 0
