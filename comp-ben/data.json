@@ -1,10 +1,10 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-13",
- "corrida_hora": "2026-12-13 02:51",
+ "corrida": "2026-12-14",
+ "corrida_hora": "2026-12-14 02:29",
  "fuentes": {
   "elempleo": {
-   "avisos": 15,
+   "avisos": 13,
    "error": null
   },
   "computrabajo": {
@@ -12,7 +12,7 @@
    "error": null
   },
   "workday": {
-   "avisos": 9,
+   "avisos": 8,
    "error": null
   },
   "greenhouse": {
@@ -30,12 +30,20 @@
  },
  "fallos": [
   {
+   "url": "https://www.elempleo.com/co/ofertas-trabajo/lider-de-nomina-y-compensacion-cajica-ref-162646949836-1886780537",
+   "motivo": "HTTP 410"
+  },
+  {
+   "url": "https://www.elempleo.com/co/ofertas-trabajo/hr-operations-payroll-compensation-coordinator-1886780536",
+   "motivo": "HTTP 410"
+  },
+  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 26,
- "descartados": 7,
+ "avisos_recogidos": 23,
+ "descartados": 6,
  "fusionados": [
   {
    "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -44,24 +52,10 @@
   }
  ],
  "nuevas": [],
- "reaparecidas": [
-  "empresa no revelada|gerente de compensacion y beneficios|bogota#anon:0-0-2026-11-08",
-  "empresa no revelada|jefe de compensacion|bogota#anon:0-0-2026-10-23",
-  "empresa no revelada|lider de compensacion y beneficios|bogota#anon:0-0-2026-10-30",
-  "clinica medicos|coordinador de compensacion|bogota",
-  "industrias inca|coordinador de compensacion|bogota",
-  "davita|hr operations payroll compensation coordinator|bogota",
-  "summar productividad|especialista procesos de compensacion|bogota",
-  "mundial de seguros|gestor de compensacion y salarios|bogota",
-  "agencia de empleo y fomento empresarial compensar|lider de nomina y compensacion cajica ref 36|bogota alrededores",
-  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
-  "fundacion universitaria konrad lorenz|profesional de nomina y compensacion|bogota",
-  "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota"
- ],
+ "reaparecidas": [],
  "ausentes": [
-  "falabella|especialista senior de compensacion|bogota",
-  "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
-  "medtronic|senior compensation operations analyst|"
+  "davita|hr operations payroll compensation coordinator|bogota",
+  "agencia de empleo y fomento empresarial compensar|lider de nomina y compensacion cajica ref 36|bogota alrededores"
  ],
  "republicadas": [],
  "vigentes": [
@@ -266,8 +260,7 @@
    "nueva": false,
    "visto_desde": "2026-11-09",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Jefe de Compensación",
@@ -331,8 +324,7 @@
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "LIDER DE COMPENSACION Y BENEFICIOS",
@@ -395,8 +387,7 @@
    "nueva": false,
    "visto_desde": "2026-10-30",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Manager – Compensation & Benefits, Japan",
@@ -524,8 +515,7 @@
    "nueva": false,
    "visto_desde": "2026-11-21",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Coordinador de Compensación",
@@ -590,8 +580,7 @@
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Coordinador de Compensación",
@@ -659,74 +648,6 @@
    "reapariciones": 0
   },
   {
-   "cargo": "Especialista Senior de Compensación",
-   "empresa": "Falabella",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 6000001.0,
-    "max": 8000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-12",
-   "vigente_hasta": "2026-12-11",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-senior-de-compensacion-1886779296",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "falabella|especialista senior de compensacion|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "multinacional latam",
-     "puntos": 15,
-     "nota": "por la lista objetivo"
-    },
-    {
-     "concepto": "está en la lista de empresas objetivo",
-     "puntos": 10,
-     "nota": "Falabella"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion, valoracion de cargos, korn ferry, equidad interna, mercer"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "8.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": 22,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-10-13",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
-  },
-  {
    "cargo": "HR Operations Payroll Compensation Coordinator",
    "empresa": "DAVITA SAS",
    "empresa_anonima": false,
@@ -771,12 +692,14 @@
     }
    ],
    "puntaje": 0,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-15",
    "republicaciones": 0,
    "reapariciones": 1,
-   "reaparecida": true
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "ESPECIALISTA PROCESOS DE COMPENSACION",
@@ -836,8 +759,7 @@
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Gestor de Compensación y Salarios - Bogotá",
@@ -897,8 +819,7 @@
    "nueva": false,
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "LÍDER DE NÓMINA Y COMPENSACIÓN - CAJICÁ | REF. 1626469498-36",
@@ -954,12 +875,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-15",
    "republicaciones": 0,
    "reapariciones": 1,
-   "reaparecida": true
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Profesional de Diseño Organizacional y Valoración de Cargos",
@@ -1019,8 +942,7 @@
    "nueva": false,
    "visto_desde": "2026-10-21",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Profesional de Nómina y Compensación",
@@ -1080,64 +1002,7 @@
    "nueva": false,
    "visto_desde": "2026-10-14",
    "republicaciones": 8,
-   "reapariciones": 1,
-   "reaparecida": true
-  },
-  {
-   "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
-   "empresa": "Cibergestión - Liquitty",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 2000001.0,
-    "max": 2500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-11-26",
-   "vigente_hasta": "2027-01-25",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/asesores-con-experiencia-en-cobranza-aumento-salarial-por-cumplimiento-1886803536",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
-   "modalidad_por_confirmar": false,
-   "id": "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-26",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
+   "reapariciones": 1
   },
   {
    "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -1203,8 +1068,7 @@
    "nueva": false,
    "visto_desde": "2026-12-05",
    "republicaciones": 1,
-   "reapariciones": 2,
-   "reaparecida": true
+   "reapariciones": 2
   },
   {
    "cargo": "Jefe De Nomina Y Compensación - Amplia experiencia en Power Bi Y Heinsohn",
@@ -1258,6 +1122,134 @@
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
    "reapariciones": 0
+  }
+ ],
+ "caidas": [
+  {
+   "cargo": "Especialista Senior de Compensación",
+   "empresa": "Falabella",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 6000001.0,
+    "max": 8000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-10-12",
+   "vigente_hasta": "2026-12-11",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-senior-de-compensacion-1886779296",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "falabella|especialista senior de compensacion|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "multinacional latam",
+     "puntos": 15,
+     "nota": "por la lista objetivo"
+    },
+    {
+     "concepto": "está en la lista de empresas objetivo",
+     "puntos": 10,
+     "nota": "Falabella"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion, valoracion de cargos, korn ferry, equidad interna, mercer"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "8.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": 22,
+   "nueva": false,
+   "visto_desde": "2026-10-13",
+   "republicaciones": 0,
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-14",
+   "dias_publicada": 62
+  },
+  {
+   "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
+   "empresa": "Cibergestión - Liquitty",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 2000001.0,
+    "max": 2500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-11-26",
+   "vigente_hasta": "2027-01-25",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/asesores-con-experiencia-en-cobranza-aumento-salarial-por-cumplimiento-1886803536",
+     "id_fuente": null
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -15,
+   "nueva": false,
+   "visto_desde": "2026-11-26",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-14",
+   "dias_publicada": 18
   },
   {
    "cargo": "Senior Compensation Operations Analyst",
@@ -1313,14 +1305,13 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-11",
    "republicaciones": 0,
-   "reapariciones": 0
-  }
- ],
- "caidas": [
+   "reapariciones": 0,
+   "desaparecio": "2026-12-14",
+   "dias_publicada": 33
+  },
   {
    "cargo": "jefe de recursos humanos - BARRANQUILLA",
    "empresa": "CONFIDENTIAL",
@@ -3969,75 +3960,6 @@
    ],
    "desaparecio": "2026-10-30",
    "dias_publicada": 9
-  },
-  {
-   "cargo": "Líder de Compensación y Beneficios - Nomina",
-   "empresa": "CONSORCIO CIRCULEMOS DIGITAL",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": {
-    "min": 3744798.0,
-    "max": 3744798.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-09-08",
-   "vigente_hasta": "2026-11-07",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "B0CBFB0381AE86E4",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-de-compensacion-y-beneficios-nomina-en-bogota-dc-4E384C51C449000961373E686DCF3405",
-     "id_fuente": "B0CBFB0381AE86E4"
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "consorcio circulemos digital|lider de compensacion y beneficios nomina|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Líder de Compensación y Beneficios - Nomina"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "3.744.798 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": 22,
-   "nueva": false,
-   "visto_desde": "2026-09-09",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-10-29",
-   "dias_publicada": 50
   }
  ],
  "avisos_pendientes": 0
