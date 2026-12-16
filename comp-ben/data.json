@@ -1,14 +1,14 @@
 {
  "busqueda": "comp-ben",
  "corrida": "2026-12-16",
- "corrida_hora": "2026-12-16 05:02",
+ "corrida_hora": "2026-12-16 20:18",
  "fuentes": {
   "elempleo": {
-   "avisos": 16,
+   "avisos": 17,
    "error": null
   },
   "computrabajo": {
-   "avisos": 0,
+   "avisos": 1,
    "error": null
   },
   "workday": {
@@ -30,32 +30,12 @@
  },
  "fallos": [
   {
-   "url": "https://co.computrabajo.com/trabajo-de-compensacion-y-beneficios",
-   "motivo": "prohibido por robots.txt"
-  },
-  {
-   "url": "https://co.computrabajo.com/trabajo-de-compensacion",
-   "motivo": "prohibido por robots.txt"
-  },
-  {
-   "url": "https://co.computrabajo.com/trabajo-de-total-rewards",
-   "motivo": "prohibido por robots.txt"
-  },
-  {
-   "url": "https://co.computrabajo.com/trabajo-de-jefe-de-compensacion-y-beneficios",
-   "motivo": "prohibido por robots.txt"
-  },
-  {
-   "url": "https://co.computrabajo.com/trabajo-de-gerente-de-compensacion-y-beneficios",
-   "motivo": "prohibido por robots.txt"
-  },
-  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 24,
- "descartados": 6,
+ "avisos_recogidos": 26,
+ "descartados": 8,
  "fusionados": [
   {
    "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -63,14 +43,8 @@
    "parecido": 0.75
   }
  ],
- "nuevas": [
-  "empresa no revelada|especialista de compensacion|bogota#anon:0-0-2026-12-15",
-  "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-12-15"
- ],
- "reaparecidas": [
-  "roche|reward partner|budapest#202609-124420",
-  "roche|compensation and|budapest#202611-129168"
- ],
+ "nuevas": [],
+ "reaparecidas": [],
  "ausentes": [
   "azzorti|coordinador de compensacion|bogota",
   "summar temporales|jefe de nomina y compensacion amplia experiencia en power bi y heinsohn|bogota"
@@ -146,8 +120,7 @@
    "nueva": false,
    "visto_desde": "2026-11-10",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Especialista de Compensación",
@@ -213,7 +186,7 @@
    ],
    "puntaje": 47,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-16",
    "republicaciones": 0,
    "reapariciones": 0
@@ -284,8 +257,7 @@
    "nueva": false,
    "visto_desde": "2026-11-17",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Gerente de Compensación y Beneficios",
@@ -730,13 +702,13 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -802,7 +774,7 @@
    ],
    "puntaje": 7,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-16",
    "republicaciones": 0,
    "reapariciones": 0
@@ -1213,13 +1185,13 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   }
  ],
