@@ -1,14 +1,14 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-16",
- "corrida_hora": "2026-12-16 20:18",
+ "corrida": "2026-12-17",
+ "corrida_hora": "2026-12-17 17:13",
  "fuentes": {
   "elempleo": {
-   "avisos": 17,
+   "avisos": 16,
    "error": null
   },
   "computrabajo": {
-   "avisos": 1,
+   "avisos": 2,
    "error": null
   },
   "workday": {
@@ -35,7 +35,7 @@
   }
  ],
  "avisos_recogidos": 26,
- "descartados": 8,
+ "descartados": 7,
  "fusionados": [
   {
    "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -44,11 +44,10 @@
   }
  ],
  "nuevas": [],
- "reaparecidas": [],
- "ausentes": [
-  "azzorti|coordinador de compensacion|bogota",
-  "summar temporales|jefe de nomina y compensacion amplia experiencia en power bi y heinsohn|bogota"
+ "reaparecidas": [
+  "azzorti|coordinador de compensacion|bogota"
  ],
+ "ausentes": [],
  "republicadas": [],
  "vigentes": [
   {
@@ -181,7 +180,7 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 47,
@@ -702,14 +701,12 @@
     }
    ],
    "puntaje": 22,
-   "ausencias": 2,
+   "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-12-10",
    "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
+   "reapariciones": 1,
+   "reaparecida": true
   },
   {
    "cargo": "Profesional de Relaciones Laborales, Contratación, Estructura y Compensación",
@@ -769,7 +766,7 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 7,
@@ -1137,7 +1134,9 @@
    "visto_desde": "2026-12-05",
    "republicaciones": 1,
    "reapariciones": 2
-  },
+  }
+ ],
+ "caidas": [
   {
    "cargo": "Jefe De Nomina Y Compensación - Amplia experiencia en Power Bi Y Heinsohn",
    "empresa": "SUMMAR TEMPORALES SAS",
@@ -1185,17 +1184,16 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-08",
    "republicaciones": 0,
    "reapariciones": 0,
    "marcas": [
     "no apareció hoy en la fuente (2 de 3)"
-   ]
-  }
- ],
- "caidas": [
+   ],
+   "desaparecio": "2026-12-17",
+   "dias_publicada": 9
+  },
   {
    "cargo": "HR Operations Payroll Compensation Coordinator",
    "empresa": "DAVITA SAS",
