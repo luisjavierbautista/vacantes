@@ -1,18 +1,18 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-18",
- "corrida_hora": "2026-12-18 16:47",
+ "corrida": "2026-12-19",
+ "corrida_hora": "2026-12-19 15:54",
  "fuentes": {
   "elempleo": {
    "avisos": 15,
    "error": null
   },
   "computrabajo": {
-   "avisos": 2,
+   "avisos": 3,
    "error": null
   },
   "workday": {
-   "avisos": 7,
+   "avisos": 6,
    "error": null
   },
   "greenhouse": {
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 1,
+   "avisos": 0,
    "error": null
   },
   "apify_linkedin": {
@@ -30,12 +30,16 @@
  },
  "fallos": [
   {
+   "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-diseno-organizacional-y-valoracion-de-cargos-1886782678",
+   "motivo": "HTTP 410"
+  },
+  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 25,
- "descartados": 7,
+ "avisos_recogidos": 24,
+ "descartados": 6,
  "fusionados": [
   {
    "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -43,9 +47,12 @@
    "parecido": 0.75
   }
  ],
- "nuevas": [],
+ "nuevas": [
+  "conectar tv|lider de compensacion nomina bogota portal 80|bogota"
+ ],
  "reaparecidas": [],
  "ausentes": [
+  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
   "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota"
  ],
  "republicadas": [],
@@ -122,75 +129,6 @@
    "reapariciones": 1
   },
   {
-   "cargo": "Especialista de Compensación",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
-   "salario": null,
-   "publicado": "2026-12-15",
-   "vigente_hasta": "2027-02-13",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-de-compensacion-1886810364",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|especialista de compensacion|bogota#anon:0-0-2026-12-15",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida"
-   ],
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Especialista de Compensación"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "el aviso no revela la empresa: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion, valoracion de cargos, compensacion variable"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 3 día(s)"
-    }
-   ],
-   "puntaje": 47,
-   "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-16",
-   "republicaciones": 0,
-   "reapariciones": 0
-  },
-  {
    "cargo": "Compensation and (Non-Exempt for use in DE only)",
    "empresa": "Roche",
    "empresa_anonima": false,
@@ -257,6 +195,70 @@
    "visto_desde": "2026-11-17",
    "republicaciones": 0,
    "reapariciones": 1
+  },
+  {
+   "cargo": "Especialista de Compensación",
+   "empresa": "CONFIDENTIAL",
+   "empresa_anonima": true,
+   "ciudad": "Bogotá D.C.",
+   "salario": null,
+   "publicado": "2026-12-15",
+   "vigente_hasta": "2027-02-13",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-de-compensacion-1886810364",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "empresa no revelada|especialista de compensacion|bogota#anon:0-0-2026-12-15",
+   "duplicados_hoy": 1,
+   "marcas": [
+    "empresa no revelada: puede estar repetida"
+   ],
+   "desglose": [
+    {
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Especialista de Compensación"
+    },
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "el aviso no revela la empresa: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion, valoracion de cargos, compensacion variable"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 37,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-12-16",
+   "republicaciones": 0,
+   "reapariciones": 0
   },
   {
    "cargo": "Gerente de Compensación y Beneficios",
@@ -708,30 +710,30 @@
    "reapariciones": 1
   },
   {
-   "cargo": "Profesional de Relaciones Laborales, Contratación, Estructura y Compensación",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
+   "cargo": "Lider de Compensacion Nomina - Bogota Portal 80",
+   "empresa": "Conectar Tv",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
    "salario": {
-    "min": 3500001.0,
-    "max": 4000000.0,
+    "min": 2500000.0,
+    "max": 2500000.0,
     "moneda": "COP",
     "periodo": "MONTH"
    },
-   "publicado": "2026-12-15",
-   "vigente_hasta": "2027-02-13",
+   "publicado": "2026-12-18",
+   "vigente_hasta": "2027-02-16",
    "contrato": "FULL_TIME",
    "agencia": null,
    "direccion": null,
    "lat": null,
    "lon": null,
-   "id_fuente": null,
+   "id_fuente": "64810F6611DB7AFD",
    "pais": null,
    "fuentes": [
     {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-relaciones-laborales-contratacion-estructura-y-compensacion-1886776942",
-     "id_fuente": null
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-de-compensacion-nomina-bogota-portal-80-en-bogota-dc-F7BEE0506B10E51961373E686DCF3405",
+     "id_fuente": "64810F6611DB7AFD"
     }
    ],
    "inc": [
@@ -741,16 +743,13 @@
    "modalidad": null,
    "modalidad_literal": null,
    "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-12-15",
+   "id": "conectar tv|lider de compensacion nomina bogota portal 80|bogota",
    "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida"
-   ],
    "desglose": [
     {
      "concepto": "origen de la empresa",
      "puntos": 0,
-     "nota": "el aviso no revela la empresa: no suma ni resta"
+     "nota": "no se pudo determinar: no suma ni resta"
     },
     {
      "concepto": "el cuerpo menciona la técnica del oficio",
@@ -760,18 +759,18 @@
     {
      "concepto": "salario publicado por debajo de $18.000.000",
      "puntos": -15,
-     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
     },
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 3 día(s)"
+     "nota": "hace 1 día(s)"
     }
    ],
    "puntaje": 7,
    "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-16",
+   "nueva": true,
+   "visto_desde": "2026-12-19",
    "republicaciones": 0,
    "reapariciones": 0
   },
@@ -949,11 +948,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-21",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Profesional de Nómina y Compensación",
@@ -1016,6 +1018,69 @@
    "reapariciones": 1
   },
   {
+   "cargo": "Profesional de Relaciones Laborales, Contratación, Estructura y Compensación",
+   "empresa": "CONFIDENTIAL",
+   "empresa_anonima": true,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 3500001.0,
+    "max": 4000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-15",
+   "vigente_hasta": "2027-02-13",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-relaciones-laborales-contratacion-estructura-y-compensacion-1886776942",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-12-15",
+   "duplicados_hoy": 1,
+   "marcas": [
+    "empresa no revelada: puede estar repetida"
+   ],
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "el aviso no revela la empresa: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -3,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-12-16",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
    "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
    "empresa": "Cibergestión - Liquitty",
    "empresa_anonima": false,
@@ -1062,13 +1127,13 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-26",
    "republicaciones": 0,
    "reapariciones": 2,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -1094,12 +1159,12 @@
    "fuentes": [
     {
      "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807003",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807001",
      "id_fuente": null
     },
     {
      "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807001",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-nomina-y-compensacion-power-bi-y-heinsohn-1886807003",
      "id_fuente": null
     },
     {
@@ -3761,71 +3826,6 @@
    "reapariciones": 1,
    "desaparecio": "2026-11-05",
    "dias_publicada": 62
-  },
-  {
-   "cargo": "Gerente de gestion humana Bogota",
-   "empresa": "Laboratorio Farpag",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": null,
-   "publicado": "2026-09-01",
-   "vigente_hasta": "2026-10-31",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "47E5CCBE1CB66E91",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-gerente-de-gestion-humana-bogota-en-bogota-dc-340F7E6B615A1C8A61373E686DCF3405",
-     "id_fuente": "47E5CCBE1CB66E91"
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "laboratorio farpag|gerente de gestion humana|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 12,
-   "nueva": false,
-   "visto_desde": "2026-09-01",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-11-03",
-   "dias_publicada": 63
   }
  ],
  "avisos_pendientes": 0
