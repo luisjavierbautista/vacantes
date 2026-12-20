@@ -1,7 +1,7 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-19",
- "corrida_hora": "2026-12-19 15:54",
+ "corrida": "2026-12-20",
+ "corrida_hora": "2026-12-20 16:08",
  "fuentes": {
   "elempleo": {
    "avisos": 15,
@@ -30,10 +30,6 @@
  },
  "fallos": [
   {
-   "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-diseno-organizacional-y-valoracion-de-cargos-1886782678",
-   "motivo": "HTTP 410"
-  },
-  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
@@ -47,13 +43,10 @@
    "parecido": 0.75
   }
  ],
- "nuevas": [
-  "conectar tv|lider de compensacion nomina bogota portal 80|bogota"
- ],
+ "nuevas": [],
  "reaparecidas": [],
  "ausentes": [
-  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
-  "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota"
+  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota"
  ],
  "republicadas": [],
  "vigentes": [
@@ -764,12 +757,12 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 7,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-19",
    "republicaciones": 0,
    "reapariciones": 0
@@ -948,13 +941,13 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-21",
    "republicaciones": 0,
    "reapariciones": 1,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -1081,62 +1074,6 @@
    "reapariciones": 0
   },
   {
-   "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
-   "empresa": "Cibergestión - Liquitty",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 2000001.0,
-    "max": 2500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-11-26",
-   "vigente_hasta": "2027-01-25",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/asesores-con-experiencia-en-cobranza-aumento-salarial-por-cumplimiento-1886803536",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
-   "modalidad_por_confirmar": false,
-   "id": "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -15,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-26",
-   "republicaciones": 0,
-   "reapariciones": 2,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
-  },
-  {
    "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
    "empresa": "SUMMAR PRODUCTIVIDAD S.A.S",
    "empresa_anonima": false,
@@ -1204,6 +1141,63 @@
   }
  ],
  "caidas": [
+  {
+   "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
+   "empresa": "Cibergestión - Liquitty",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 2000001.0,
+    "max": 2500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-11-26",
+   "vigente_hasta": "2027-01-25",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/asesores-con-experiencia-en-cobranza-aumento-salarial-por-cumplimiento-1886803536",
+     "id_fuente": null
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -15,
+   "nueva": false,
+   "visto_desde": "2026-11-26",
+   "republicaciones": 0,
+   "reapariciones": 2,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-20",
+   "dias_publicada": 24
+  },
   {
    "cargo": "Jefe De Nomina Y Compensación - Amplia experiencia en Power Bi Y Heinsohn",
    "empresa": "SUMMAR TEMPORALES SAS",
