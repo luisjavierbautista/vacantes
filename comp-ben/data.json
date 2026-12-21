@@ -1,14 +1,14 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-20",
- "corrida_hora": "2026-12-20 16:08",
+ "corrida": "2026-12-21",
+ "corrida_hora": "2026-12-21 20:14",
  "fuentes": {
   "elempleo": {
    "avisos": 15,
    "error": null
   },
   "computrabajo": {
-   "avisos": 3,
+   "avisos": 2,
    "error": null
   },
   "workday": {
@@ -34,8 +34,8 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 24,
- "descartados": 6,
+ "avisos_recogidos": 23,
+ "descartados": 5,
  "fusionados": [
   {
    "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -45,9 +45,7 @@
  ],
  "nuevas": [],
  "reaparecidas": [],
- "ausentes": [
-  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota"
- ],
+ "ausentes": [],
  "republicadas": [],
  "vigentes": [
   {
@@ -193,7 +191,7 @@
    "cargo": "Especialista de Compensación",
    "empresa": "CONFIDENTIAL",
    "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": null,
    "publicado": "2026-12-15",
    "vigente_hasta": "2027-02-13",
@@ -257,7 +255,7 @@
    "cargo": "Gerente de Compensación y Beneficios",
    "empresa": "CONFIDENTIAL",
    "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": null,
    "publicado": "2026-11-08",
    "vigente_hasta": "2027-01-07",
@@ -321,7 +319,7 @@
    "cargo": "Jefe de Compensación",
    "empresa": "CONFIDENTIAL",
    "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": null,
    "publicado": "2026-10-23",
    "vigente_hasta": "2026-12-22",
@@ -385,7 +383,7 @@
    "cargo": "LIDER DE COMPENSACION Y BENEFICIOS",
    "empresa": "CONFIDENTIAL",
    "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": null,
    "publicado": "2026-10-30",
    "vigente_hasta": "2026-12-29",
@@ -516,7 +514,7 @@
    "cargo": "coordinador de compensación",
    "empresa": "Clinica Medicos SA",
    "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": null,
    "publicado": "2026-11-20",
    "vigente_hasta": "2027-01-19",
@@ -576,7 +574,7 @@
    "cargo": "Coordinador de Compensación",
    "empresa": "INDUSTRIAS INCA S.A.S.",
    "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": {
     "min": 4500001.0,
     "max": 5500000.0,
@@ -757,7 +755,7 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 2 día(s)"
+     "nota": "hace 3 día(s)"
     }
    ],
    "puntaje": 7,
@@ -771,7 +769,7 @@
    "cargo": "ESPECIALISTA PROCESOS DE COMPENSACION",
    "empresa": "SUMMAR PRODUCTIVIDAD S.A.S",
    "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": {
     "min": 3000001.0,
     "max": 3500000.0,
@@ -831,7 +829,7 @@
    "cargo": "Gestor de Compensación y Salarios - Bogotá",
    "empresa": "COMPAÑÍA MUNDIAL DE SEGUROS S.A",
    "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": {
     "min": 3500001.0,
     "max": 4000000.0,
@@ -888,73 +886,10 @@
    "reapariciones": 1
   },
   {
-   "cargo": "Profesional de Diseño Organizacional y Valoración de Cargos",
-   "empresa": "SERDAN SA",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 3500001.0,
-    "max": 4000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-20",
-   "vigente_hasta": "2026-12-19",
-   "contrato": "PER_DIEM",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-diseno-organizacional-y-valoracion-de-cargos-1886782678",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "valoracion de cargos"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -3,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-10-21",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
-  },
-  {
    "cargo": "Profesional de Nómina y Compensación",
    "empresa": "Fundación Universitaria Konrad Lorenz",
    "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": {
     "min": 3500001.0,
     "max": 4000000.0,
@@ -1014,7 +949,7 @@
    "cargo": "Profesional de Relaciones Laborales, Contratación, Estructura y Compensación",
    "empresa": "CONFIDENTIAL",
    "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": {
     "min": 3500001.0,
     "max": 4000000.0,
@@ -1077,7 +1012,7 @@
    "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
    "empresa": "SUMMAR PRODUCTIVIDAD S.A.S",
    "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
+   "ciudad": "Bogotá",
    "salario": {
     "min": 5500001.0,
     "max": 6000000.0,
@@ -1141,6 +1076,70 @@
   }
  ],
  "caidas": [
+  {
+   "cargo": "Profesional de Diseño Organizacional y Valoración de Cargos",
+   "empresa": "SERDAN SA",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá D.C.",
+   "salario": {
+    "min": 3500001.0,
+    "max": 4000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-10-20",
+   "vigente_hasta": "2026-12-19",
+   "contrato": "PER_DIEM",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-diseno-organizacional-y-valoracion-de-cargos-1886782678",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "valoracion de cargos"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -3,
+   "nueva": false,
+   "visto_desde": "2026-10-21",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-21",
+   "dias_publicada": 61
+  },
   {
    "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
    "empresa": "Cibergestión - Liquitty",
@@ -3755,71 +3754,6 @@
    ],
    "desaparecio": "2026-11-06",
    "dias_publicada": 3
-  },
-  {
-   "cargo": "Líder de Nómina y Compensación",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 5500001.0,
-    "max": 6000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-09-04",
-   "vigente_hasta": "2026-11-03",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/lider-de-nomina-y-compensacion-1886762031",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|lider de nomina y compensacion|bogota#anon:5500001-6000000-2026-09-04",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "el aviso no revela la empresa: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion, estructura salarial, equidad interna"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "6.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -3,
-   "nueva": false,
-   "visto_desde": "2026-09-04",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "desaparecio": "2026-11-05",
-   "dias_publicada": 62
   }
  ],
  "avisos_pendientes": 0
