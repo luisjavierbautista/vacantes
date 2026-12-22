@@ -1,18 +1,18 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-21",
- "corrida_hora": "2026-12-21 20:14",
+ "corrida": "2026-12-22",
+ "corrida_hora": "2026-12-22 17:59",
  "fuentes": {
   "elempleo": {
-   "avisos": 15,
+   "avisos": 16,
    "error": null
   },
   "computrabajo": {
-   "avisos": 2,
+   "avisos": 4,
    "error": null
   },
   "workday": {
-   "avisos": 6,
+   "avisos": 7,
    "error": null
   },
   "greenhouse": {
@@ -30,12 +30,20 @@
  },
  "fallos": [
   {
+   "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-compensacion-1886784716",
+   "motivo": "HTTP 410"
+  },
+  {
+   "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-procesos-de-compensacion-1886784576",
+   "motivo": "HTTP 410"
+  },
+  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 23,
- "descartados": 5,
+ "avisos_recogidos": 27,
+ "descartados": 6,
  "fusionados": [
   {
    "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -43,10 +51,22 @@
    "parecido": 0.75
   }
  ],
- "nuevas": [],
- "reaparecidas": [],
- "ausentes": [],
- "republicadas": [],
+ "nuevas": [
+  "serdan mision temporal|profesional de diseno organizacional y compensacion|bogota"
+ ],
+ "reaparecidas": [
+  "davita|hr operations payroll compensation coordinator|bogota",
+  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
+  "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota"
+ ],
+ "ausentes": [
+  "empresa no revelada|jefe de compensacion|bogota#anon:0-0-2026-10-23",
+  "summar productividad|especialista procesos de compensacion|bogota"
+ ],
+ "republicadas": [
+  "davita|hr operations payroll compensation coordinator|bogota",
+  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota"
+ ],
  "vigentes": [
   {
    "cargo": "Reward Partner",
@@ -348,7 +368,8 @@
    "id": "empresa no revelada|jefe de compensacion|bogota#anon:0-0-2026-10-23",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -373,7 +394,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
@@ -701,30 +722,92 @@
    "reapariciones": 1
   },
   {
-   "cargo": "Lider de Compensacion Nomina - Bogota Portal 80",
-   "empresa": "Conectar Tv",
+   "cargo": "HR Operations Payroll Compensation Coordinator",
+   "empresa": "DAVITA SAS",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá",
+   "salario": null,
+   "publicado": "2026-10-14",
+   "vigente_hasta": "2027-01-21",
+   "contrato": "TEMPORARY",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/hr-operations-payroll-compensation-coordinator-1886812660",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "davita|hr operations payroll compensation coordinator|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 0 día(s)"
+    }
+   ],
+   "puntaje": 10,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-10-15",
+   "republicaciones": 1,
+   "reapariciones": 2,
+   "reaparecida": true
+  },
+  {
+   "cargo": "Profesional de Diseño Organizacional y Compensación",
+   "empresa": "SERDAN - MISION TEMPORAL",
    "empresa_anonima": false,
    "ciudad": "Bogotá, D.C.",
    "salario": {
-    "min": 2500000.0,
-    "max": 2500000.0,
+    "min": 3000000.0,
+    "max": 3000000.0,
     "moneda": "COP",
     "periodo": "MONTH"
    },
-   "publicado": "2026-12-18",
-   "vigente_hasta": "2027-02-16",
+   "publicado": "2026-12-21",
+   "vigente_hasta": "2027-02-19",
    "contrato": "FULL_TIME",
    "agencia": null,
    "direccion": null,
    "lat": null,
    "lon": null,
-   "id_fuente": "64810F6611DB7AFD",
+   "id_fuente": "61A976259EF1887C",
    "pais": null,
    "fuentes": [
     {
      "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-de-compensacion-nomina-bogota-portal-80-en-bogota-dc-F7BEE0506B10E51961373E686DCF3405",
-     "id_fuente": "64810F6611DB7AFD"
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-A50657688A3525AA61373E686DCF3405",
+     "id_fuente": "61A976259EF1887C"
+    },
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-383244268759F00A61373E686DCF3405",
+     "id_fuente": "61A976259EF1887C"
     }
    ],
    "inc": [
@@ -734,7 +817,72 @@
    "modalidad": null,
    "modalidad_literal": null,
    "modalidad_por_confirmar": false,
-   "id": "conectar tv|lider de compensacion nomina bogota portal 80|bogota",
+   "id": "serdan mision temporal|profesional de diseno organizacional y compensacion|bogota",
+   "duplicados_hoy": 2,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "valoracion de cargos"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "3.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 7,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-22",
+   "republicaciones": 0,
+   "reapariciones": 0
+  },
+  {
+   "cargo": "Profesional de Diseño Organizacional y Valoración de Cargos",
+   "empresa": "SERDAN SA",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá",
+   "salario": {
+    "min": 3500001.0,
+    "max": 4000000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-10-20",
+   "vigente_hasta": "2027-02-19",
+   "contrato": "PER_DIEM",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-diseno-organizacional-y-valoracion-de-cargos-1886812319",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
    "duplicados_hoy": 1,
    "desglose": [
     {
@@ -745,25 +893,26 @@
     {
      "concepto": "el cuerpo menciona la técnica del oficio",
      "puntos": 12,
-     "nota": "compensacion"
+     "nota": "valoracion de cargos"
     },
     {
      "concepto": "salario publicado por debajo de $18.000.000",
      "puntos": -15,
-     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
     },
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 3 día(s)"
+     "nota": "hace 1 día(s)"
     }
    ],
    "puntaje": 7,
    "ausencias": 0,
    "nueva": false,
-   "visto_desde": "2026-12-19",
-   "republicaciones": 0,
-   "reapariciones": 0
+   "visto_desde": "2026-10-21",
+   "republicaciones": 1,
+   "reapariciones": 2,
+   "reaparecida": true
   },
   {
    "cargo": "ESPECIALISTA PROCESOS DE COMPENSACION",
@@ -819,11 +968,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Gestor de Compensación y Salarios - Bogotá",
@@ -884,6 +1036,66 @@
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
    "reapariciones": 1
+  },
+  {
+   "cargo": "Lider de Compensacion Nomina - Bogota Portal 80",
+   "empresa": "Conectar Tv",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": {
+    "min": 2500000.0,
+    "max": 2500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-18",
+   "vigente_hasta": "2027-02-16",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "64810F6611DB7AFD",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-lider-de-compensacion-nomina-bogota-portal-80-en-bogota-dc-F7BEE0506B10E51961373E686DCF3405",
+     "id_fuente": "64810F6611DB7AFD"
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "conectar tv|lider de compensacion nomina bogota portal 80|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -3,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-12-19",
+   "republicaciones": 0,
+   "reapariciones": 0
   },
   {
    "cargo": "Profesional de Nómina y Compensación",
@@ -1009,6 +1221,60 @@
    "reapariciones": 0
   },
   {
+   "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
+   "empresa": "Cibergestión - Liquitty",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá",
+   "salario": {
+    "min": 2000001.0,
+    "max": 2500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-11-26",
+   "vigente_hasta": "2027-01-25",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/asesores-con-experiencia-en-cobranza-aumento-salarial-por-cumplimiento-1886803536",
+     "id_fuente": null
+    }
+   ],
+   "inc": [],
+   "deducidos": [],
+   "modalidad": "presencial",
+   "modalidad_literal": "presencial",
+   "modalidad_por_confirmar": false,
+   "id": "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": -15,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-11-26",
+   "republicaciones": 0,
+   "reapariciones": 3,
+   "reaparecida": true
+  },
+  {
    "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
    "empresa": "SUMMAR PRODUCTIVIDAD S.A.S",
    "empresa_anonima": false,
@@ -1077,127 +1343,6 @@
  ],
  "caidas": [
   {
-   "cargo": "Profesional de Diseño Organizacional y Valoración de Cargos",
-   "empresa": "SERDAN SA",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 3500001.0,
-    "max": 4000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-10-20",
-   "vigente_hasta": "2026-12-19",
-   "contrato": "PER_DIEM",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/profesional-de-diseno-organizacional-y-valoracion-de-cargos-1886782678",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "valoracion de cargos"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -3,
-   "nueva": false,
-   "visto_desde": "2026-10-21",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-12-21",
-   "dias_publicada": 61
-  },
-  {
-   "cargo": "Asesores con Experiencia en Cobranza, Aumento Salarial Por Cumplimiento",
-   "empresa": "Cibergestión - Liquitty",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 2000001.0,
-    "max": 2500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-11-26",
-   "vigente_hasta": "2027-01-25",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/asesores-con-experiencia-en-cobranza-aumento-salarial-por-cumplimiento-1886803536",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
-   "modalidad_por_confirmar": false,
-   "id": "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "2.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": -15,
-   "nueva": false,
-   "visto_desde": "2026-11-26",
-   "republicaciones": 0,
-   "reapariciones": 2,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-12-20",
-   "dias_publicada": 24
-  },
-  {
    "cargo": "Jefe De Nomina Y Compensación - Amplia experiencia en Power Bi Y Heinsohn",
    "empresa": "SUMMAR TEMPORALES SAS",
    "empresa_anonima": false,
@@ -1253,61 +1398,6 @@
    ],
    "desaparecio": "2026-12-17",
    "dias_publicada": 9
-  },
-  {
-   "cargo": "HR Operations Payroll Compensation Coordinator",
-   "empresa": "DAVITA SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": null,
-   "publicado": "2026-10-14",
-   "vigente_hasta": "2026-12-13",
-   "contrato": "TEMPORARY",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/hr-operations-payroll-compensation-coordinator-1886780536",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "davita|hr operations payroll compensation coordinator|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 0,
-   "nueva": false,
-   "visto_desde": "2026-10-15",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-12-16",
-   "dias_publicada": 62
   },
   {
    "cargo": "LÍDER DE NÓMINA Y COMPENSACIÓN - CAJICÁ | REF. 1626469498-36",
@@ -3689,71 +3779,6 @@
    ],
    "desaparecio": "2026-11-08",
    "dias_publicada": 71
-  },
-  {
-   "cargo": "Administrador(a) de Compensación y Beneficios",
-   "empresa": "PTA SAS",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": null,
-   "publicado": "2026-11-03",
-   "vigente_hasta": "2027-01-02",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "772BFD5D2E35F996",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administradora-de-compensacion-y-beneficios-en-bogota-dc-3833AEFB9B61CA2661373E686DCF3405",
-     "id_fuente": "772BFD5D2E35F996"
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "pta|administrador de compensacion y beneficios|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 0 día(s)"
-    }
-   ],
-   "puntaje": 22,
-   "nueva": false,
-   "visto_desde": "2026-11-03",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-11-06",
-   "dias_publicada": 3
   }
  ],
  "avisos_pendientes": 0
