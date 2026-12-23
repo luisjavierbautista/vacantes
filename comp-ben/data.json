@@ -1,10 +1,10 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-22",
- "corrida_hora": "2026-12-22 17:59",
+ "corrida": "2026-12-23",
+ "corrida_hora": "2026-12-23 17:54",
  "fuentes": {
   "elempleo": {
-   "avisos": 16,
+   "avisos": 1,
    "error": null
   },
   "computrabajo": {
@@ -30,42 +30,33 @@
  },
  "fallos": [
   {
-   "url": "https://www.elempleo.com/co/ofertas-trabajo/jefe-de-compensacion-1886784716",
-   "motivo": "HTTP 410"
-  },
-  {
-   "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-procesos-de-compensacion-1886784576",
-   "motivo": "HTTP 410"
-  },
-  {
    "url": "https://api.apify.com/v2/acts/fantastic-jobs~advanced-linkedin-job-search-api/run-sync-get-dataset-items?token=CENSURADO",
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 27,
- "descartados": 6,
- "fusionados": [
-  {
-   "conservado": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
-   "absorbido": "JEFE DE NÓMINA Y COMPENSACIÓN MANEJO DE SISTEMA HEINSOHN Y POWER BI",
-   "parecido": 0.75
-  }
- ],
- "nuevas": [
-  "serdan mision temporal|profesional de diseno organizacional y compensacion|bogota"
- ],
- "reaparecidas": [
-  "davita|hr operations payroll compensation coordinator|bogota",
-  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
-  "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota"
- ],
+ "avisos_recogidos": 12,
+ "descartados": 5,
+ "fusionados": [],
+ "nuevas": [],
+ "reaparecidas": [],
  "ausentes": [
+  "empresa no revelada|especialista de compensacion|bogota#anon:0-0-2026-12-15",
+  "empresa no revelada|gerente de compensacion y beneficios|bogota#anon:0-0-2026-11-08",
   "empresa no revelada|jefe de compensacion|bogota#anon:0-0-2026-10-23",
-  "summar productividad|especialista procesos de compensacion|bogota"
+  "empresa no revelada|lider de compensacion y beneficios|bogota#anon:0-0-2026-10-30",
+  "clinica medicos|coordinador de compensacion|bogota",
+  "industrias inca|coordinador de compensacion|bogota",
+  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota",
+  "summar productividad|especialista procesos de compensacion|bogota",
+  "mundial de seguros|gestor de compensacion y salarios|bogota",
+  "conectar tv|lider de compensacion nomina bogota portal 80|bogota",
+  "fundacion universitaria konrad lorenz|profesional de nomina y compensacion|bogota",
+  "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-12-15",
+  "cibergestion liquitty|asesores en cobranza aumento salarial por cumplimiento|bogota",
+  "summar productividad|jefe de nomina y compensacion power bi y heinsohn|bogota"
  ],
  "republicadas": [
-  "davita|hr operations payroll compensation coordinator|bogota",
-  "serdan|profesional de diseno organizacional y valoracion de cargos|bogota"
+  "serdan mision temporal|profesional de diseno organizacional y compensacion|bogota"
  ],
  "vigentes": [
   {
@@ -240,7 +231,8 @@
    "id": "empresa no revelada|especialista de compensacion|bogota#anon:0-0-2026-12-15",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -265,7 +257,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-16",
    "republicaciones": 0,
@@ -304,7 +296,8 @@
    "id": "empresa no revelada|gerente de compensacion y beneficios|bogota#anon:0-0-2026-11-08",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -329,7 +322,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-09",
    "republicaciones": 0,
@@ -369,7 +362,7 @@
    "duplicados_hoy": 1,
    "marcas": [
     "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "desglose": [
     {
@@ -394,7 +387,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
@@ -432,7 +425,8 @@
    "id": "empresa no revelada|lider de compensacion y beneficios|bogota#anon:0-0-2026-10-30",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -457,7 +451,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-30",
    "republicaciones": 0,
@@ -585,76 +579,14 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-21",
    "republicaciones": 0,
-   "reapariciones": 1
-  },
-  {
-   "cargo": "Coordinador de Compensación",
-   "empresa": "INDUSTRIAS INCA S.A.S.",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá",
-   "salario": {
-    "min": 4500001.0,
-    "max": 5500000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-12-09",
-   "vigente_hasta": "2027-02-07",
-   "contrato": "TEMPORARY",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-compensacion-1886807935",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "industrias inca|coordinador de compensacion|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Coordinador de Compensación"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion, valoracion de cargos, bandas salariales"
-    },
-    {
-     "concepto": "salario publicado por debajo de $18.000.000",
-     "puntos": -15,
-     "nota": "5.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    }
-   ],
-   "puntaje": 22,
-   "ausencias": 0,
-   "nueva": false,
-   "visto_desde": "2026-12-10",
-   "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Coordinador de Compensación",
@@ -722,6 +654,74 @@
    "reapariciones": 1
   },
   {
+   "cargo": "Coordinador de Compensación",
+   "empresa": "INDUSTRIAS INCA S.A.S.",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá",
+   "salario": {
+    "min": 4500001.0,
+    "max": 5500000.0,
+    "moneda": "COP",
+    "periodo": "MONTH"
+   },
+   "publicado": "2026-12-09",
+   "vigente_hasta": "2027-02-07",
+   "contrato": "TEMPORARY",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": null,
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "elempleo",
+     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-de-compensacion-1886807935",
+     "id_fuente": null
+    }
+   ],
+   "inc": [
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "industrias inca|coordinador de compensacion|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Coordinador de Compensación"
+    },
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion, valoracion de cargos, bandas salariales"
+    },
+    {
+     "concepto": "salario publicado por debajo de $18.000.000",
+     "puntos": -15,
+     "nota": "5.500.000 COP — se muestra igual: el publicado casi nunca es el negociado"
+    }
+   ],
+   "puntaje": 22,
+   "ausencias": 1,
+   "nueva": false,
+   "visto_desde": "2026-12-10",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
+  },
+  {
    "cargo": "HR Operations Payroll Compensation Coordinator",
    "empresa": "DAVITA SAS",
    "empresa_anonima": false,
@@ -767,7 +767,7 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 0 día(s)"
+     "nota": "hace 1 día(s)"
     }
    ],
    "puntaje": 10,
@@ -775,8 +775,7 @@
    "nueva": false,
    "visto_desde": "2026-10-15",
    "republicaciones": 1,
-   "reapariciones": 2,
-   "reaparecida": true
+   "reapariciones": 2
   },
   {
    "cargo": "Profesional de Diseño Organizacional y Compensación",
@@ -790,7 +789,7 @@
     "periodo": "MONTH"
    },
    "publicado": "2026-12-21",
-   "vigente_hasta": "2027-02-19",
+   "vigente_hasta": "2027-02-21",
    "contrato": "FULL_TIME",
    "agencia": null,
    "direccion": null,
@@ -801,7 +800,7 @@
    "fuentes": [
     {
      "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-A50657688A3525AA61373E686DCF3405",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-27E1C6292B59D5AB61373E686DCF3405",
      "id_fuente": "61A976259EF1887C"
     },
     {
@@ -838,14 +837,14 @@
     {
      "concepto": "publicada hace menos de 3 días",
      "puntos": 10,
-     "nota": "hace 1 día(s)"
+     "nota": "hace 2 día(s)"
     }
    ],
    "puntaje": 7,
    "ausencias": 0,
-   "nueva": true,
+   "nueva": false,
    "visto_desde": "2026-12-22",
-   "republicaciones": 0,
+   "republicaciones": 1,
    "reapariciones": 0
   },
   {
@@ -907,12 +906,14 @@
     }
    ],
    "puntaje": 7,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-21",
    "republicaciones": 1,
    "reapariciones": 2,
-   "reaparecida": true
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "ESPECIALISTA PROCESOS DE COMPENSACION",
@@ -968,13 +969,13 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-10-24",
    "republicaciones": 0,
    "reapariciones": 1,
    "marcas": [
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ]
   },
   {
@@ -1031,11 +1032,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-03",
    "republicaciones": 0,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Lider de Compensacion Nomina - Bogota Portal 80",
@@ -1091,11 +1095,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-19",
    "republicaciones": 0,
-   "reapariciones": 0
+   "reapariciones": 0,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Profesional de Nómina y Compensación",
@@ -1151,11 +1158,14 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-10-14",
    "republicaciones": 8,
-   "reapariciones": 1
+   "reapariciones": 1,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "Profesional de Relaciones Laborales, Contratación, Estructura y Compensación",
@@ -1194,7 +1204,8 @@
    "id": "empresa no revelada|profesional de relaciones laborales contratacion estructura y compensacion|bogota#anon:3500001-4000000-2026-12-15",
    "duplicados_hoy": 1,
    "marcas": [
-    "empresa no revelada: puede estar repetida"
+    "empresa no revelada: puede estar repetida",
+    "no apareció hoy en la fuente (1 de 3)"
    ],
    "desglose": [
     {
@@ -1214,7 +1225,7 @@
     }
    ],
    "puntaje": -3,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-16",
    "republicaciones": 0,
@@ -1267,12 +1278,14 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-11-26",
    "republicaciones": 0,
    "reapariciones": 3,
-   "reaparecida": true
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   },
   {
    "cargo": "JEFE DE NOMINA Y COMPENSACION, POWER BI Y HEINSOHN",
@@ -1334,11 +1347,14 @@
     }
    ],
    "puntaje": -15,
-   "ausencias": 0,
+   "ausencias": 1,
    "nueva": false,
    "visto_desde": "2026-12-05",
    "republicaciones": 1,
-   "reapariciones": 2
+   "reapariciones": 2,
+   "marcas": [
+    "no apareció hoy en la fuente (1 de 3)"
+   ]
   }
  ],
  "caidas": [
