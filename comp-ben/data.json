@@ -1,7 +1,7 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-27",
- "corrida_hora": "2026-12-27 17:22",
+ "corrida": "2026-12-28",
+ "corrida_hora": "2026-12-28 21:29",
  "fuentes": {
   "elempleo": {
    "avisos": 0,
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 1,
+   "avisos": 0,
    "error": null
   },
   "apify_linkedin": {
@@ -34,18 +34,12 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 13,
- "descartados": 7,
+ "avisos_recogidos": 12,
+ "descartados": 6,
  "fusionados": [],
  "nuevas": [],
- "reaparecidas": [
-  "roche|reward partner|budapest#202609-124420",
-  "roche|compensation and|budapest#202611-129168",
-  "gsk|manager compensation benefits japan|japan tokyo akasaka#452294"
- ],
- "ausentes": [
-  "cobra instalaciones y servicios sucursal|jefe de recursos humanos|bogota"
- ],
+ "reaparecidas": [],
+ "ausentes": [],
  "republicadas": [],
  "vigentes": [
   {
@@ -117,8 +111,7 @@
    "nueva": false,
    "visto_desde": "2026-11-10",
    "republicaciones": 0,
-   "reapariciones": 2,
-   "reaparecida": true
+   "reapariciones": 2
   },
   {
    "cargo": "Compensation and (Non-Exempt for use in DE only)",
@@ -186,8 +179,7 @@
    "nueva": false,
    "visto_desde": "2026-11-17",
    "republicaciones": 0,
-   "reapariciones": 2,
-   "reaparecida": true
+   "reapariciones": 2
   },
   {
    "cargo": "Manager – Compensation & Benefits, Japan",
@@ -255,8 +247,7 @@
    "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
-   "reapariciones": 1,
-   "reaparecida": true
+   "reapariciones": 1
   },
   {
    "cargo": "Especialista de Compensación - Aplicación IA",
@@ -314,83 +305,14 @@
      "concepto": "salario publicado por debajo de $18.000.000",
      "puntos": -15,
      "nota": "4.000.000 COP — se muestra igual: el publicado casi nunca es el negociado"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 3 día(s)"
     }
    ],
-   "puntaje": 32,
+   "puntaje": 22,
    "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-12-24",
    "republicaciones": 0,
    "reapariciones": 0
-  },
-  {
-   "cargo": "Jefe de recursos humanos",
-   "empresa": "COBRA INSTALACIONES Y SERVICIOS SUCURSAL S.A",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
-   "salario": null,
-   "publicado": "2026-11-13",
-   "vigente_hasta": "2027-01-12",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "3D1EEFDCB1B2B956",
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-recursos-humanos-en-bogota-dc-1A5CFE95B070D26961373E686DCF3405",
-     "id_fuente": "3D1EEFDCB1B2B956"
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "cobra instalaciones y servicios sucursal|jefe de recursos humanos|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 12,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-19",
-   "republicaciones": 0,
-   "reapariciones": 2,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ]
   },
   {
    "cargo": "Profesional de Diseño Organizacional y Compensación",
@@ -459,6 +381,71 @@
   }
  ],
  "caidas": [
+  {
+   "cargo": "Jefe de recursos humanos",
+   "empresa": "COBRA INSTALACIONES Y SERVICIOS SUCURSAL S.A",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": null,
+   "publicado": "2026-11-13",
+   "vigente_hasta": "2027-01-12",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "3D1EEFDCB1B2B956",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-recursos-humanos-en-bogota-dc-1A5CFE95B070D26961373E686DCF3405",
+     "id_fuente": "3D1EEFDCB1B2B956"
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "cobra instalaciones y servicios sucursal|jefe de recursos humanos|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 12,
+   "nueva": false,
+   "visto_desde": "2026-11-19",
+   "republicaciones": 0,
+   "reapariciones": 2,
+   "marcas": [
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "desaparecio": "2026-12-28",
+   "dias_publicada": 39
+  },
   {
    "cargo": "Coordinador de Compensación",
    "empresa": "AZZORTI",
