@@ -1,14 +1,14 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-28",
- "corrida_hora": "2026-12-28 21:29",
+ "corrida": "2026-12-29",
+ "corrida_hora": "2026-12-29 18:47",
  "fuentes": {
   "elempleo": {
    "avisos": 0,
    "error": null
   },
   "computrabajo": {
-   "avisos": 4,
+   "avisos": 5,
    "error": null
   },
   "workday": {
@@ -34,10 +34,12 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 12,
+ "avisos_recogidos": 13,
  "descartados": 6,
  "fusionados": [],
- "nuevas": [],
+ "nuevas": [
+  "chevyplan|especialista de compensacion y beneficios|bogota"
+ ],
  "reaparecidas": [],
  "ausentes": [],
  "republicadas": [],
@@ -112,6 +114,72 @@
    "visto_desde": "2026-11-10",
    "republicaciones": 0,
    "reapariciones": 2
+  },
+  {
+   "cargo": "Especialista de Compensación y Beneficios - Bogotá",
+   "empresa": "ChevyPlan S.A.",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": null,
+   "publicado": "2026-12-28",
+   "vigente_hasta": "2027-02-26",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "8FD82DDBED20359C",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-de-compensacion-y-beneficios-bogota-en-bogota-dc-903F8943DBA3A18B61373E686DCF3405",
+     "id_fuente": "8FD82DDBED20359C"
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "chevyplan|especialista de compensacion y beneficios|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Especialista de Compensación y Beneficios - Bogotá"
+    },
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion, valoracion de cargos"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    },
+    {
+     "concepto": "publicada hace menos de 3 días",
+     "puntos": 10,
+     "nota": "hace 1 día(s)"
+    }
+   ],
+   "puntaje": 47,
+   "ausencias": 0,
+   "nueva": true,
+   "visto_desde": "2026-12-29",
+   "republicaciones": 0,
+   "reapariciones": 0
   },
   {
    "cargo": "Compensation and (Non-Exempt for use in DE only)",
@@ -326,7 +394,7 @@
     "periodo": "MONTH"
    },
    "publicado": "2026-12-21",
-   "vigente_hasta": "2027-02-21",
+   "vigente_hasta": "2027-02-19",
    "contrato": "FULL_TIME",
    "agencia": null,
    "direccion": null,
@@ -337,12 +405,12 @@
    "fuentes": [
     {
      "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-27E1C6292B59D5AB61373E686DCF3405",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-383244268759F00A61373E686DCF3405",
      "id_fuente": "61A976259EF1887C"
     },
     {
      "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-383244268759F00A61373E686DCF3405",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-profesional-de-diseno-organizacional-y-compensacion-en-bogota-dc-27E1C6292B59D5AB61373E686DCF3405",
      "id_fuente": "61A976259EF1887C"
     }
    ],
