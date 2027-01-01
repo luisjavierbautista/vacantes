@@ -1,7 +1,7 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2026-12-31",
- "corrida_hora": "2026-12-31 18:41",
+ "corrida": "2027-01-01",
+ "corrida_hora": "2027-01-01 18:51",
  "fuentes": {
   "elempleo": {
    "avisos": 0,
@@ -12,7 +12,7 @@
    "error": null
   },
   "workday": {
-   "avisos": 2,
+   "avisos": 0,
    "error": null
   },
   "greenhouse": {
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 1,
+   "avisos": 2,
    "error": null
   },
   "apify_linkedin": {
@@ -38,7 +38,7 @@
    "motivo": "HTTP 429"
   },
   {
-   "url": "https://abinbev.wd1.myworkdayjobs.com/wday/cxs/abinbev/GHQ/jobs",
+   "url": "https://abinbev.wd1.myworkdayjobs.com/wday/cxs/abinbev/COL/jobs",
    "motivo": "HTTP 429"
   },
   {
@@ -62,7 +62,15 @@
    "motivo": "HTTP 429"
   },
   {
-   "url": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
+   "url": "https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs",
+   "motivo": "HTTP 429"
+  },
+  {
+   "url": "https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs",
+   "motivo": "HTTP 429"
+  },
+  {
+   "url": "https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs",
    "motivo": "HTTP 429"
   },
   {
@@ -74,11 +82,7 @@
    "motivo": "HTTP 429"
   },
   {
-   "url": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
-   "motivo": "HTTP 429"
-  },
-  {
-   "url": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
    "motivo": "HTTP 429"
   },
   {
@@ -151,14 +155,6 @@
   },
   {
    "url": "https://bbva.wd3.myworkdayjobs.com/wday/cxs/bbva/BBVA/jobs",
-   "motivo": "HTTP 429"
-  },
-  {
-   "url": "https://bbva.wd3.myworkdayjobs.com/wday/cxs/bbva/BBVA/jobs",
-   "motivo": "HTTP 429"
-  },
-  {
-   "url": "https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs",
    "motivo": "HTTP 429"
   },
   {
@@ -174,8 +170,8 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 8,
- "descartados": 4,
+ "avisos_recogidos": 7,
+ "descartados": 3,
  "fusionados": [],
  "nuevas": [],
  "reaparecidas": [],
@@ -220,7 +216,7 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "dice remoto, pero el aviso es de Hungría: confirma que contrate desde Colombia",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "id": "roche|reward partner|budapest#202609-124420",
    "duplicados_hoy": 1,
@@ -252,9 +248,78 @@
     }
    ],
    "puntaje": 50,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-11-10",
+   "republicaciones": 0,
+   "reapariciones": 2
+  },
+  {
+   "cargo": "Compensation and (Non-Exempt for use in DE only)",
+   "empresa": "Roche",
+   "empresa_anonima": false,
+   "ciudad": "Budapest",
+   "salario": null,
+   "publicado": "2026-11-17",
+   "vigente_hasta": null,
+   "contrato": "Tiempo completo",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "202611-129168",
+   "pais": "Hungría",
+   "fuentes": [
+    {
+     "fuente": "workday",
+     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Reward-Analyst---Stock--Fixed-term-_202611-129168-2",
+     "id_fuente": "202611-129168"
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Home office",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "dice remoto, pero el aviso es de Hungría: confirma que contrate desde Colombia",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "roche|compensation and|budapest#202611-129168",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "multinacional europea",
+     "puntos": 15,
+     "nota": "por la lista objetivo"
+    },
+    {
+     "concepto": "está en la lista de empresas objetivo",
+     "puntos": 10,
+     "nota": "Roche"
+    },
+    {
+     "concepto": "remoto, pero anclado a Hungría",
+     "puntos": 0,
+     "nota": "«Home office» en un aviso de Hungría: no confirma que contrate desde Colombia, así que no suma"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "total rewards"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 37,
+   "ausencias": 2,
+   "nueva": false,
+   "visto_desde": "2026-11-17",
    "republicaciones": 0,
    "reapariciones": 2
   },
@@ -310,88 +375,14 @@
      "concepto": "salario",
      "puntos": 0,
      "nota": "sin salario publicado, no suma ni resta"
-    },
-    {
-     "concepto": "publicada hace menos de 3 días",
-     "puntos": 10,
-     "nota": "hace 3 día(s)"
     }
    ],
-   "puntaje": 47,
+   "puntaje": 37,
    "ausencias": 0,
    "nueva": false,
    "visto_desde": "2026-12-29",
    "republicaciones": 0,
    "reapariciones": 0
-  },
-  {
-   "cargo": "Compensation and (Non-Exempt for use in DE only)",
-   "empresa": "Roche",
-   "empresa_anonima": false,
-   "ciudad": "Budapest",
-   "salario": null,
-   "publicado": "2026-11-17",
-   "vigente_hasta": null,
-   "contrato": "Tiempo completo",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "202611-129168",
-   "pais": "Hungría",
-   "fuentes": [
-    {
-     "fuente": "workday",
-     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Reward-Analyst---Stock--Fixed-term-_202611-129168-2",
-     "id_fuente": "202611-129168"
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Home office",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "dice remoto, pero el aviso es de Hungría: confirma que contrate desde Colombia",
-    "no apareció hoy en la fuente (1 de 3)"
-   ],
-   "id": "roche|compensation and|budapest#202611-129168",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "multinacional europea",
-     "puntos": 15,
-     "nota": "por la lista objetivo"
-    },
-    {
-     "concepto": "está en la lista de empresas objetivo",
-     "puntos": 10,
-     "nota": "Roche"
-    },
-    {
-     "concepto": "remoto, pero anclado a Hungría",
-     "puntos": 0,
-     "nota": "«Home office» en un aviso de Hungría: no confirma que contrate desde Colombia, así que no suma"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "total rewards"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 37,
-   "ausencias": 1,
-   "nueva": false,
-   "visto_desde": "2026-11-17",
-   "republicaciones": 0,
-   "reapariciones": 2
   },
   {
    "cargo": "Manager – Compensation & Benefits, Japan",
@@ -424,7 +415,7 @@
    "modalidad_por_confirmar": false,
    "marcas": [
     "dice remoto, pero el aviso es de Japón: confirma que contrate desde Colombia",
-    "no apareció hoy en la fuente (1 de 3)"
+    "no apareció hoy en la fuente (2 de 3)"
    ],
    "id": "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
    "duplicados_hoy": 1,
@@ -456,7 +447,7 @@
     }
    ],
    "puntaje": 37,
-   "ausencias": 1,
+   "ausencias": 2,
    "nueva": false,
    "visto_desde": "2026-12-02",
    "republicaciones": 0,
@@ -2745,129 +2736,6 @@
    ],
    "desaparecio": "2026-11-18",
    "dias_publicada": 61
-  },
-  {
-   "cargo": "Gerente de compensación y arquitectura organizacional",
-   "empresa": "CONFIDENTIAL",
-   "empresa_anonima": true,
-   "ciudad": "Bogotá D.C.",
-   "salario": {
-    "min": 18000001.0,
-    "max": 21000000.0,
-    "moneda": "COP",
-    "periodo": "MONTH"
-   },
-   "publicado": "2026-09-15",
-   "vigente_hasta": "2026-11-14",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/gerente-de-compensacion-y-arquitectura-organizacional-1886766909",
-     "id_fuente": null
-    }
-   ],
-   "inc": [],
-   "deducidos": [],
-   "modalidad": "presencial",
-   "modalidad_literal": "presencial",
-   "modalidad_por_confirmar": false,
-   "id": "empresa no revelada|gerente de compensacion y arquitectura organizacional|bogota#anon:18000001-21000000-2026-09-15",
-   "duplicados_hoy": 1,
-   "marcas": [
-    "empresa no revelada: puede estar repetida",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Gerente de compensación y arquitectura organizacional"
-    },
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "el aviso no revela la empresa: no suma ni resta"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion, remuneracion, hay group, equidad interna, mercer"
-    },
-    {
-     "concepto": "salario publicado igual o sobre $18.000.000",
-     "puntos": 12,
-     "nota": "21.000.000 COP"
-    }
-   ],
-   "puntaje": 49,
-   "nueva": false,
-   "visto_desde": "2026-09-15",
-   "republicaciones": 0,
-   "reapariciones": 1,
-   "desaparecio": "2026-11-16",
-   "dias_publicada": 62
-  },
-  {
-   "cargo": "Coordinador Compensación y Gestión Laboral",
-   "empresa": "UCompensar",
-   "empresa_anonima": false,
-   "ciudad": "Bogotá D.C.",
-   "salario": null,
-   "publicado": "2026-10-14",
-   "vigente_hasta": "2026-12-13",
-   "contrato": "FULL_TIME",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": null,
-   "pais": null,
-   "fuentes": [
-    {
-     "fuente": "elempleo",
-     "url": "https://www.elempleo.com/co/ofertas-trabajo/coordinador-compensacion-y-gestion-laboral-1886780370",
-     "id_fuente": null
-    }
-   ],
-   "inc": [
-    "salario",
-    "modalidad"
-   ],
-   "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
-   "modalidad_por_confirmar": false,
-   "id": "ucompensar|coordinador compensacion y gestion laboral|bogota",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 0,
-   "nueva": false,
-   "visto_desde": "2026-10-15",
-   "republicaciones": 0,
-   "reapariciones": 0,
-   "marcas": [
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "desaparecio": "2026-11-16",
-   "dias_publicada": 32
   }
  ],
  "avisos_pendientes": 0
