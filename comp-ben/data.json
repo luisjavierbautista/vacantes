@@ -1,14 +1,14 @@
 {
  "busqueda": "comp-ben",
- "corrida": "2027-01-01",
- "corrida_hora": "2027-01-01 18:51",
+ "corrida": "2027-01-02",
+ "corrida_hora": "2027-01-02 17:23",
  "fuentes": {
   "elempleo": {
    "avisos": 0,
    "error": null
   },
   "computrabajo": {
-   "avisos": 5,
+   "avisos": 6,
    "error": null
   },
   "workday": {
@@ -20,7 +20,7 @@
    "error": null
   },
   "arbeitnow": {
-   "avisos": 2,
+   "avisos": 0,
    "error": null
   },
   "apify_linkedin": {
@@ -90,6 +90,14 @@
    "motivo": "HTTP 429"
   },
   {
+   "url": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+   "motivo": "HTTP 429"
+  },
+  {
+   "url": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+   "motivo": "HTTP 429"
+  },
+  {
    "url": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
    "motivo": "HTTP 429"
   },
@@ -131,14 +139,6 @@
   },
   {
    "url": "https://iberdrola.wd3.myworkdayjobs.com/wday/cxs/iberdrola/Iberdrola/jobs",
-   "motivo": "HTTP 429"
-  },
-  {
-   "url": "https://iberdrola.wd3.myworkdayjobs.com/wday/cxs/iberdrola/Iberdrola/jobs",
-   "motivo": "HTTP 429"
-  },
-  {
-   "url": "https://repsol.wd3.myworkdayjobs.com/wday/cxs/repsol/Repsol/jobs",
    "motivo": "HTTP 429"
   },
   {
@@ -155,6 +155,14 @@
   },
   {
    "url": "https://bbva.wd3.myworkdayjobs.com/wday/cxs/bbva/BBVA/jobs",
+   "motivo": "HTTP 429"
+  },
+  {
+   "url": "https://bbva.wd3.myworkdayjobs.com/wday/cxs/bbva/BBVA/jobs",
+   "motivo": "HTTP 429"
+  },
+  {
+   "url": "https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs",
    "motivo": "HTTP 429"
   },
   {
@@ -170,159 +178,16 @@
    "motivo": "HTTP 401"
   }
  ],
- "avisos_recogidos": 7,
- "descartados": 3,
+ "avisos_recogidos": 6,
+ "descartados": 1,
  "fusionados": [],
  "nuevas": [],
- "reaparecidas": [],
- "ausentes": [
-  "roche|reward partner|budapest#202609-124420",
-  "roche|compensation and|budapest#202611-129168",
-  "gsk|manager compensation benefits japan|japan tokyo akasaka#452294"
+ "reaparecidas": [
+  "cobra instalaciones y servicios sucursal|jefe de recursos humanos|bogota"
  ],
+ "ausentes": [],
  "republicadas": [],
  "vigentes": [
-  {
-   "cargo": "Reward Partner",
-   "empresa": "Roche",
-   "empresa_anonima": false,
-   "ciudad": "Budapest",
-   "salario": null,
-   "publicado": "2026-11-10",
-   "vigente_hasta": null,
-   "contrato": "Tiempo completo",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "202609-124420",
-   "pais": "Hungría",
-   "fuentes": [
-    {
-     "fuente": "workday",
-     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Reward-Partner_202609-124420-1",
-     "id_fuente": "202609-124420"
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [],
-   "otros_lugares": [
-    "Warsaw"
-   ],
-   "modalidad": "remoto",
-   "modalidad_literal": "Home office",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "dice remoto, pero el aviso es de Hungría: confirma que contrate desde Colombia",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "roche|reward partner|budapest#202609-124420",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "cargo objetivo de la búsqueda",
-     "puntos": 25,
-     "nota": "Reward Partner"
-    },
-    {
-     "concepto": "multinacional europea",
-     "puntos": 15,
-     "nota": "por la lista objetivo"
-    },
-    {
-     "concepto": "está en la lista de empresas objetivo",
-     "puntos": 10,
-     "nota": "Roche"
-    },
-    {
-     "concepto": "remoto, pero anclado a Hungría",
-     "puntos": 0,
-     "nota": "«Home office» en un aviso de Hungría: no confirma que contrate desde Colombia, así que no suma"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 50,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-10",
-   "republicaciones": 0,
-   "reapariciones": 2
-  },
-  {
-   "cargo": "Compensation and (Non-Exempt for use in DE only)",
-   "empresa": "Roche",
-   "empresa_anonima": false,
-   "ciudad": "Budapest",
-   "salario": null,
-   "publicado": "2026-11-17",
-   "vigente_hasta": null,
-   "contrato": "Tiempo completo",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "202611-129168",
-   "pais": "Hungría",
-   "fuentes": [
-    {
-     "fuente": "workday",
-     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Reward-Analyst---Stock--Fixed-term-_202611-129168-2",
-     "id_fuente": "202611-129168"
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Home office",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "dice remoto, pero el aviso es de Hungría: confirma que contrate desde Colombia",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "roche|compensation and|budapest#202611-129168",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "multinacional europea",
-     "puntos": 15,
-     "nota": "por la lista objetivo"
-    },
-    {
-     "concepto": "está en la lista de empresas objetivo",
-     "puntos": 10,
-     "nota": "Roche"
-    },
-    {
-     "concepto": "remoto, pero anclado a Hungría",
-     "puntos": 0,
-     "nota": "«Home office» en un aviso de Hungría: no confirma que contrate desde Colombia, así que no suma"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "total rewards"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 37,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-11-17",
-   "republicaciones": 0,
-   "reapariciones": 2
-  },
   {
    "cargo": "Especialista de Compensación y Beneficios - Bogotá",
    "empresa": "ChevyPlan S.A.",
@@ -383,75 +248,6 @@
    "visto_desde": "2026-12-29",
    "republicaciones": 0,
    "reapariciones": 0
-  },
-  {
-   "cargo": "Manager – Compensation & Benefits, Japan",
-   "empresa": "GSK",
-   "empresa_anonima": false,
-   "ciudad": "Japan - Tokyo - Akasaka",
-   "salario": null,
-   "publicado": "2026-12-02",
-   "vigente_hasta": null,
-   "contrato": "A tiempo completo",
-   "agencia": null,
-   "direccion": null,
-   "lat": null,
-   "lon": null,
-   "id_fuente": "452294",
-   "pais": "Japón",
-   "fuentes": [
-    {
-     "fuente": "workday",
-     "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Japan---Tokyo---Akasaka/Manager---Compensation---Benefits--Japan_452294-1",
-     "id_fuente": "452294"
-    }
-   ],
-   "inc": [
-    "salario"
-   ],
-   "deducidos": [],
-   "modalidad": "remoto",
-   "modalidad_literal": "Remote",
-   "modalidad_por_confirmar": false,
-   "marcas": [
-    "dice remoto, pero el aviso es de Japón: confirma que contrate desde Colombia",
-    "no apareció hoy en la fuente (2 de 3)"
-   ],
-   "id": "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
-   "duplicados_hoy": 1,
-   "desglose": [
-    {
-     "concepto": "multinacional europea",
-     "puntos": 15,
-     "nota": "por la lista objetivo"
-    },
-    {
-     "concepto": "está en la lista de empresas objetivo",
-     "puntos": 10,
-     "nota": "GSK"
-    },
-    {
-     "concepto": "remoto, pero anclado a Japón",
-     "puntos": 0,
-     "nota": "«Remote» en un aviso de Japón: no confirma que contrate desde Colombia, así que no suma"
-    },
-    {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "job evaluation, pay equity"
-    },
-    {
-     "concepto": "salario",
-     "puntos": 0,
-     "nota": "sin salario publicado, no suma ni resta"
-    }
-   ],
-   "puntaje": 37,
-   "ausencias": 2,
-   "nueva": false,
-   "visto_desde": "2026-12-02",
-   "republicaciones": 0,
-   "reapariciones": 1
   },
   {
    "cargo": "Especialista de Compensación - Aplicación IA",
@@ -517,6 +313,68 @@
    "visto_desde": "2026-12-24",
    "republicaciones": 0,
    "reapariciones": 0
+  },
+  {
+   "cargo": "Jefe de recursos humanos",
+   "empresa": "COBRA INSTALACIONES Y SERVICIOS SUCURSAL S.A",
+   "empresa_anonima": false,
+   "ciudad": "Bogotá, D.C.",
+   "salario": null,
+   "publicado": "2026-11-13",
+   "vigente_hasta": "2027-01-12",
+   "contrato": "FULL_TIME",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "3D1EEFDCB1B2B956",
+   "pais": null,
+   "fuentes": [
+    {
+     "fuente": "computrabajo",
+     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-recursos-humanos-en-bogota-dc-1A5CFE95B070D26961373E686DCF3405",
+     "id_fuente": "3D1EEFDCB1B2B956"
+    }
+   ],
+   "inc": [
+    "salario",
+    "modalidad"
+   ],
+   "deducidos": [],
+   "modalidad": null,
+   "modalidad_literal": null,
+   "modalidad_por_confirmar": false,
+   "id": "cobra instalaciones y servicios sucursal|jefe de recursos humanos|bogota",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "cargo secundario de RR.HH.",
+     "puntos": 0,
+     "nota": "solo suma si el cuerpo habla de compensación"
+    },
+    {
+     "concepto": "origen de la empresa",
+     "puntos": 0,
+     "nota": "no se pudo determinar: no suma ni resta"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "compensacion"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 12,
+   "ausencias": 0,
+   "nueva": false,
+   "visto_desde": "2026-11-19",
+   "republicaciones": 0,
+   "reapariciones": 3,
+   "reaparecida": true
   },
   {
    "cargo": "Profesional de Diseño Organizacional y Compensación",
@@ -586,52 +444,63 @@
  ],
  "caidas": [
   {
-   "cargo": "Jefe de recursos humanos",
-   "empresa": "COBRA INSTALACIONES Y SERVICIOS SUCURSAL S.A",
+   "cargo": "Reward Partner",
+   "empresa": "Roche",
    "empresa_anonima": false,
-   "ciudad": "Bogotá, D.C.",
+   "ciudad": "Budapest",
    "salario": null,
-   "publicado": "2026-11-13",
-   "vigente_hasta": "2027-01-12",
-   "contrato": "FULL_TIME",
+   "publicado": "2026-11-10",
+   "vigente_hasta": null,
+   "contrato": "Tiempo completo",
    "agencia": null,
    "direccion": null,
    "lat": null,
    "lon": null,
-   "id_fuente": "3D1EEFDCB1B2B956",
-   "pais": null,
+   "id_fuente": "202609-124420",
+   "pais": "Hungría",
    "fuentes": [
     {
-     "fuente": "computrabajo",
-     "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-recursos-humanos-en-bogota-dc-1A5CFE95B070D26961373E686DCF3405",
-     "id_fuente": "3D1EEFDCB1B2B956"
+     "fuente": "workday",
+     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Reward-Partner_202609-124420-1",
+     "id_fuente": "202609-124420"
     }
    ],
    "inc": [
-    "salario",
-    "modalidad"
+    "salario"
    ],
    "deducidos": [],
-   "modalidad": null,
-   "modalidad_literal": null,
+   "otros_lugares": [
+    "Warsaw"
+   ],
+   "modalidad": "remoto",
+   "modalidad_literal": "Home office",
    "modalidad_por_confirmar": false,
-   "id": "cobra instalaciones y servicios sucursal|jefe de recursos humanos|bogota",
+   "marcas": [
+    "dice remoto, pero el aviso es de Hungría: confirma que contrate desde Colombia",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "roche|reward partner|budapest#202609-124420",
    "duplicados_hoy": 1,
    "desglose": [
     {
-     "concepto": "cargo secundario de RR.HH.",
-     "puntos": 0,
-     "nota": "solo suma si el cuerpo habla de compensación"
+     "concepto": "cargo objetivo de la búsqueda",
+     "puntos": 25,
+     "nota": "Reward Partner"
     },
     {
-     "concepto": "origen de la empresa",
-     "puntos": 0,
-     "nota": "no se pudo determinar: no suma ni resta"
+     "concepto": "multinacional europea",
+     "puntos": 15,
+     "nota": "por la lista objetivo"
     },
     {
-     "concepto": "el cuerpo menciona la técnica del oficio",
-     "puntos": 12,
-     "nota": "compensacion"
+     "concepto": "está en la lista de empresas objetivo",
+     "puntos": 10,
+     "nota": "Roche"
+    },
+    {
+     "concepto": "remoto, pero anclado a Hungría",
+     "puntos": 0,
+     "nota": "«Home office» en un aviso de Hungría: no confirma que contrate desde Colombia, así que no suma"
     },
     {
      "concepto": "salario",
@@ -639,16 +508,153 @@
      "nota": "sin salario publicado, no suma ni resta"
     }
    ],
-   "puntaje": 12,
+   "puntaje": 50,
    "nueva": false,
-   "visto_desde": "2026-11-19",
+   "visto_desde": "2026-11-10",
    "republicaciones": 0,
    "reapariciones": 2,
+   "desaparecio": "2027-01-02",
+   "dias_publicada": 53
+  },
+  {
+   "cargo": "Compensation and (Non-Exempt for use in DE only)",
+   "empresa": "Roche",
+   "empresa_anonima": false,
+   "ciudad": "Budapest",
+   "salario": null,
+   "publicado": "2026-11-17",
+   "vigente_hasta": null,
+   "contrato": "Tiempo completo",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "202611-129168",
+   "pais": "Hungría",
+   "fuentes": [
+    {
+     "fuente": "workday",
+     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Reward-Analyst---Stock--Fixed-term-_202611-129168-2",
+     "id_fuente": "202611-129168"
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Home office",
+   "modalidad_por_confirmar": false,
    "marcas": [
+    "dice remoto, pero el aviso es de Hungría: confirma que contrate desde Colombia",
     "no apareció hoy en la fuente (2 de 3)"
    ],
-   "desaparecio": "2026-12-28",
-   "dias_publicada": 39
+   "id": "roche|compensation and|budapest#202611-129168",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "multinacional europea",
+     "puntos": 15,
+     "nota": "por la lista objetivo"
+    },
+    {
+     "concepto": "está en la lista de empresas objetivo",
+     "puntos": 10,
+     "nota": "Roche"
+    },
+    {
+     "concepto": "remoto, pero anclado a Hungría",
+     "puntos": 0,
+     "nota": "«Home office» en un aviso de Hungría: no confirma que contrate desde Colombia, así que no suma"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "total rewards"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 37,
+   "nueva": false,
+   "visto_desde": "2026-11-17",
+   "republicaciones": 0,
+   "reapariciones": 2,
+   "desaparecio": "2027-01-02",
+   "dias_publicada": 46
+  },
+  {
+   "cargo": "Manager – Compensation & Benefits, Japan",
+   "empresa": "GSK",
+   "empresa_anonima": false,
+   "ciudad": "Japan - Tokyo - Akasaka",
+   "salario": null,
+   "publicado": "2026-12-02",
+   "vigente_hasta": null,
+   "contrato": "A tiempo completo",
+   "agencia": null,
+   "direccion": null,
+   "lat": null,
+   "lon": null,
+   "id_fuente": "452294",
+   "pais": "Japón",
+   "fuentes": [
+    {
+     "fuente": "workday",
+     "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Japan---Tokyo---Akasaka/Manager---Compensation---Benefits--Japan_452294-1",
+     "id_fuente": "452294"
+    }
+   ],
+   "inc": [
+    "salario"
+   ],
+   "deducidos": [],
+   "modalidad": "remoto",
+   "modalidad_literal": "Remote",
+   "modalidad_por_confirmar": false,
+   "marcas": [
+    "dice remoto, pero el aviso es de Japón: confirma que contrate desde Colombia",
+    "no apareció hoy en la fuente (2 de 3)"
+   ],
+   "id": "gsk|manager compensation benefits japan|japan tokyo akasaka#452294",
+   "duplicados_hoy": 1,
+   "desglose": [
+    {
+     "concepto": "multinacional europea",
+     "puntos": 15,
+     "nota": "por la lista objetivo"
+    },
+    {
+     "concepto": "está en la lista de empresas objetivo",
+     "puntos": 10,
+     "nota": "GSK"
+    },
+    {
+     "concepto": "remoto, pero anclado a Japón",
+     "puntos": 0,
+     "nota": "«Remote» en un aviso de Japón: no confirma que contrate desde Colombia, así que no suma"
+    },
+    {
+     "concepto": "el cuerpo menciona la técnica del oficio",
+     "puntos": 12,
+     "nota": "job evaluation, pay equity"
+    },
+    {
+     "concepto": "salario",
+     "puntos": 0,
+     "nota": "sin salario publicado, no suma ni resta"
+    }
+   ],
+   "puntaje": 37,
+   "nueva": false,
+   "visto_desde": "2026-12-02",
+   "republicaciones": 0,
+   "reapariciones": 1,
+   "desaparecio": "2027-01-02",
+   "dias_publicada": 31
   },
   {
    "cargo": "Coordinador de Compensación",
